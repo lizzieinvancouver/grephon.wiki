@@ -9,7 +9,7 @@ Read [Zohner et al. preprint](https://github.com/lizzieinvancouver/grephon/blob/
 ### Week 3 (*Thursday* Nov 3 at 17:00/noon/8am -- week between DST)
 will be Schofield_etal_2016.pdf
 
-## No grephon week of 7 November ##
+**No grephon week of 7 November**
 
 ### Week 4 (Monday, 14 Nov at 16:30/10:30/7:30)
 
