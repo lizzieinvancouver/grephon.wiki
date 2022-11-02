@@ -6,8 +6,8 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 Read [Zohner et al. preprint](https://github.com/lizzieinvancouver/grephon/blob/main/articles/Zohner_etal_preprint.pdf), if you have time also check out [Norby 2021 comment](https://github.com/lizzieinvancouver/grephon/blob/main/articles/Norby_2021.pdf) (comment on an earlier related paper). 
 
-### Week 3 (*Thursday* Nov 3 at 17:00/noon/8am -- week between DST)
-will be Schofield_etal_2016.pdf
+### Week 3 (*Thursday* Nov 3 at 17:00/noon/9am -- week between DST)
+Read Schofield_etal_2016.pdf
 
 **No grephon week of 7 November**
 
