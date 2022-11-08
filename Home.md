@@ -15,6 +15,12 @@ Read [Schofield et al. 2016](https://github.com/lizzieinvancouver/grephon/blob/m
 
 We're voting. Options are:
 
+(a) A 2022 one on tree rings and early springs: https://github.com/lizzieinvancouver/grephon/blob/main/articles/Camarero_etal_2022.pdf
+
+(b) A 2021 one on tree rings and growth phenology: https://onlinelibrary.wiley.com/doi/full/10.1111/geb.13377
+
+(c) A classic on daylength and growing season length effects across a big common garden (lots of mention of the solstice): https://github.com/lizzieinvancouver/grephon/blob/main/articles/Soolananayakanahally_etal_2013.pdf
+
 ### Week 5 (Monday, 21 Nov at 16:30/10:30/7:30)
 
 ### Week 6 (Monday, 28 Nov at 16:30/10:30/7:30)
