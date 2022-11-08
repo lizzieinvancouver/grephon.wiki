@@ -17,7 +17,7 @@ Two tasks this week:
 1. Read [Growing faster, longer or both? Modelling plastic response of Juniperus communis growth phenology to climate change](https://onlinelibrary.wiley.com/doi/full/10.1111/geb.13377) and .. 
 2. [review our notes so far](https://github.com/lizzieinvancouver/grephon/blob/main/notes/treeringnotes.pdf) with the aim of answering: are there literature review or related tasks we could do soon to better test relationships between phenology and growth and/or are there more papers to read or other directions to take the group?
 
-Each of the below got two votes ... . 
+We voted this week, but each of the below got two votes ... . 
 
 (a) A 2022 one on tree rings and early springs: https://github.com/lizzieinvancouver/grephon/blob/main/articles/Camarero_etal_2022.pdf
 
