@@ -13,6 +13,8 @@ Read [Schofield et al. 2016](https://github.com/lizzieinvancouver/grephon/blob/m
 
 ### Week 4 (Monday, 14 Nov at 16:30/10:30/7:30)
 
+We're voting. Options are:
+
 ### Week 5 (Monday, 21 Nov at 16:30/10:30/7:30)
 
 ### Week 6 (Monday, 28 Nov at 16:30/10:30/7:30)
