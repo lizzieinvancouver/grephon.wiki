@@ -7,7 +7,7 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 ### Week 5 (Monday, 21 Nov at 16:30/10:30/7:30)
 
 Two tasks again this week:
-1. Read: A classic on daylength and growing season length effects across a big common garden (lots of mention of the solstice): https://github.com/lizzieinvancouver/grephon/blob/main/articles/Soolananayakanahally_etal_2013.pdf
+1. **Read: A classic** on daylength and growing season length effects across a big common garden (lots of mention of the solstice): https://github.com/lizzieinvancouver/grephon/blob/main/articles/Soolananayakanahally_etal_2013.pdf
 2. Think on what **you want to do next** -- (a) dive in on data to look at leafout/budset-coloring and growth or (b) work on a potential concept paper (or just discuss more broadly) on what would drive these relationships, how to test them (and within that perhaps: what is most urgent to understand and what would we do if we knew the phenology x cambial growth)?
 
 ## Previous weeks ... 
