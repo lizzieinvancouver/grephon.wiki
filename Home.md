@@ -11,7 +11,7 @@ Two tasks again this week:
 2. Think on what **you want to do next** -- (a) dive in on data to look at leafout/budset-coloring and growth or (b) work on a potential concept paper (or just discuss more broadly) on what would drive these relationships, how to test them (and within that perhaps: what is most urgent to understand and what would we do if we knew the phenology x cambial growth)?
 
 Handy terms for Soolananayakanahally _et al._ 2013
-* HGC -- height growth senescence 
+* HGC -- height growth cessation 
 * GCP Green cover period (the difference between the day of the year (DOY) recorded for stages 4 and 9)
 * Stage 3 is green tips (sort of budburst), 4 is leaf unfolding, 7 = final bud set with terminal bud fully developed and covered by dark brown scales and 9 is 50% leaf coloring)
 
