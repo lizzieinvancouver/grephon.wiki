@@ -6,14 +6,16 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ### Week 6 (Monday, 28 Nov at 16:30/10:30/7:30)
 
-No paper reading! Something new begins, but be ready to answer the question in our notes file on your assigned paper:
+No paper reading! Something new begins. We try to answer what papers we wish exist? Where are the gaps? Maybe also what has to be true based on some of what we have read etc..
+
+To help with this, be ready to answer for you assigned paper: What did they measure? What did they find? What is their theory/mechanisms? What are the gaps you see? Are any of those gaps filled by other papers or data you know of that would be easy to get? 
 
 * Soolananayakanahally et al 2013: Alana
 * Tumajer et al. 20121: Ruben
 * Schofield et al. 2016: Lizzie, Ailene
-* Zohner et al. preprint: Kavya
-* Dow et al. 2022: Cat
-* Gantois ... SKIP?
+* Zohner et al. preprint: Kavya, Frederick
+* Dow et al. 2022: Cat, Janneke
+
 
 ## Previous weeks ... 
 
