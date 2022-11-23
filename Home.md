@@ -10,10 +10,10 @@ No paper reading! Something new begins. We try to answer what papers we wish exi
 
 To help with this, be ready to answer for you assigned paper: What did they measure? What did they find? What is their theory/mechanisms? What are the gaps you see? Are any of those gaps filled by other papers or data you know of that would be easy to get? 
 
-* Soolananayakanahally et al 2013: Alana, Frederick
+* Soolananayakanahally et al 2013: Kavya, Ailene
 * Tumajer et al. 20121: Ruben
 * Schofield et al. 2016: Lizzie
-* Zohner et al. preprint: Kavya, Ailene
+* Zohner et al. preprint: Alana, Frederick
 * Dow et al. 2022: Cat, Janneke
 
 
