@@ -4,6 +4,17 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next week!
 
+### Week 6 (Monday, 28 Nov at 16:30/10:30/7:30)
+
+No paper reading! Something new begins, but be ready to answer the question in our notes file on your assigned paper:
+
+* Soolananayakanahally et al 2013: Alana
+* Schofield et al. 2016: Lizzie
+* Zohner et al. preprint
+* Tree rings ... Gantois
+
+## Previous weeks ... 
+
 ### Week 5 (Monday, 21 Nov at 16:30/10:30/7:30)
 
 Two tasks again this week:
@@ -15,9 +26,6 @@ Handy terms for Soolananayakanahally _et al._ 2013
 * GCP Green cover period (the difference between the day of the year (DOY) recorded for stages 4 and 9)
 * Stage 3 is green tips (sort of budburst), 4 is leaf unfolding, 7 = final bud set with terminal bud fully developed and covered by dark brown scales and 9 is 50% leaf coloring)
 
-## Previous weeks ... 
-
-**No grephon week of 7 November**
 
 ### Week 4 (Monday, 14 Nov at 16:30/10:30/7:30)
 
@@ -33,6 +41,9 @@ We voted this week, but each of the below got two votes ... .
 
 (c) A classic on daylength and growing season length effects across a big common garden (lots of mention of the solstice): https://github.com/lizzieinvancouver/grephon/blob/main/articles/Soolananayakanahally_etal_2013.pdf
 
+**No grephon week of 7 November**
+
+
 ### Week 3 (*Thursday* Nov 3 at 17:00/noon/9am -- week between DST)
 Read [Schofield et al. 2016](https://github.com/lizzieinvancouver/grephon/blob/main/articles/Schofield_etal_2016.pdf)
 
@@ -40,13 +51,6 @@ Read [Schofield et al. 2016](https://github.com/lizzieinvancouver/grephon/blob/m
 
 Read [Zohner et al. preprint](https://github.com/lizzieinvancouver/grephon/blob/main/articles/Zohner_etal_preprint.pdf), if you have time also check out [Norby 2021 comment](https://github.com/lizzieinvancouver/grephon/blob/main/articles/Norby_2021.pdf) (comment on an earlier related paper). 
 
-
-
-
-
-### Week 6 (Monday, 28 Nov at 16:30/10:30/7:30)
-
-No paper reading! Something new begins. 
 
 ### Week 7 (Monday, 5 Dec at 16:30/10:30/7:30)
 
