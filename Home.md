@@ -6,7 +6,7 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ### Week 6 (Monday, 28 Nov at 16:30/10:30/7:30)
 
-No paper reading! Something new begins. We try to answer what papers we wish exist? Where are the gaps? Maybe also what has to be true based on some of what we have read etc..
+No (new) paper reading! Something new begins. We try to answer: what papers do we wish exist? Where are the gaps? (Maybe also what has to be true based on some of what we have read etc.).
 
 To help with this, be ready to answer for you assigned paper: What did they measure? What did they find? What is their theory/mechanisms? What are the gaps you see? Are any of those gaps filled by other papers or data you know of that would be easy to get? 
 
