@@ -9,9 +9,11 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 No paper reading! Something new begins, but be ready to answer the question in our notes file on your assigned paper:
 
 * Soolananayakanahally et al 2013: Alana
-* Schofield et al. 2016: Lizzie
-* Zohner et al. preprint
-* Tree rings ... Gantois
+* Tumajer et al. 20121: Ruben
+* Schofield et al. 2016: Lizzie, Ailene
+* Zohner et al. preprint: Kavya
+* Dow et al. 2022: Cat
+* Gantois ... SKIP?
 
 ## Previous weeks ... 
 
