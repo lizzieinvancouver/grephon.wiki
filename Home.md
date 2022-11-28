@@ -67,6 +67,6 @@ Read [Schofield et al. 2016](https://github.com/lizzieinvancouver/grephon/blob/m
 
 Read [Zohner et al. preprint](https://github.com/lizzieinvancouver/grephon/blob/main/articles/Zohner_etal_preprint.pdf), if you have time also check out [Norby 2021 comment](https://github.com/lizzieinvancouver/grephon/blob/main/articles/Norby_2021.pdf) (comment on an earlier related paper). 
 
-
+## Upcoming ...
 
 ### Week 8 (Monday, 12 Dec at 16:30/10:30/7:30) 
