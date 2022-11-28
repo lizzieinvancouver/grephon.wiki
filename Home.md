@@ -4,6 +4,19 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next week!
 
+### Week 7 (Monday, 5 Dec at 16:30/10:30/7:30)
+
+Bring your best evidence that growing season length and growth (or carbon storage, or related metric) are related for trees!
+
+* Elevational/latitudinal studies: Ailene & Janneke
+* Field warming experiments and citations from papers we've read: Frederik & Lizzie
+* Controlled experiments (growth chambers/greenhouses etc.): Ruben
+* Common gardens and all other miscellaneous areas that may look at this: Kavya
+* Heartwood and other storage locations: Alana
+* Budburst x photosynthesis: Cat
+
+## Previous weeks ... 
+
 ### Week 6 (Monday, 28 Nov at 16:30/10:30/7:30)
 
 No (new) paper reading! Something new begins. We try to answer: what papers do we wish exist? Where are the gaps? (Maybe also what has to be true based on some of what we have read etc.).
@@ -17,8 +30,6 @@ To help with this, be ready to answer for you assigned paper: What did they meas
 * Dow et al. 2022: Cat, Janneke
 
 [File from Ailene](https://docs.google.com/spreadsheets/d/1FnjkA6pQbnRd8rtbZzklJBym7ZT6b7FZg7flllBCGA8/edit?usp=sharing)
-
-## Previous weeks ... 
 
 ### Week 5 (Monday, 21 Nov at 16:30/10:30/7:30)
 
@@ -57,6 +68,5 @@ Read [Schofield et al. 2016](https://github.com/lizzieinvancouver/grephon/blob/m
 Read [Zohner et al. preprint](https://github.com/lizzieinvancouver/grephon/blob/main/articles/Zohner_etal_preprint.pdf), if you have time also check out [Norby 2021 comment](https://github.com/lizzieinvancouver/grephon/blob/main/articles/Norby_2021.pdf) (comment on an earlier related paper). 
 
 
-### Week 7 (Monday, 5 Dec at 16:30/10:30/7:30)
 
-### Week 8 (Monday, 12 Dec at 16:30/10:30/7:30) -- TENTATIVE!
+### Week 8 (Monday, 12 Dec at 16:30/10:30/7:30) 
