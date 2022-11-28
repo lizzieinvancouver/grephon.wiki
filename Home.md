@@ -16,6 +16,7 @@ To help with this, be ready to answer for you assigned paper: What did they meas
 * Zohner et al. preprint: Kavya, Ailene
 * Dow et al. 2022: Cat, Janneke
 
+[File from Ailene](https://docs.google.com/spreadsheets/d/1FnjkA6pQbnRd8rtbZzklJBym7ZT6b7FZg7flllBCGA8/edit?usp=sharing)
 
 ## Previous weeks ... 
 
