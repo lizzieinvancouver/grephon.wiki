@@ -15,6 +15,23 @@ Bring your best evidence that growing season length and growth (or carbon storag
 * Heartwood and other storage locations: Alana
 * Budburst x photosynthesis: Cat
 
+Other citations (Frederik and Lizzie):
+1. Keenan, T. F. et al. Net carbon uptake has increased through warming-induced changes in temperate forest phenology
+Zweifel, R. et al. Why trees grow at night. New Phytol. 231, 2174–2185 (2021).
+2. Tumajer, J., Scharnweber, T., Smiljanic, M. \& Wilmking, M. Limitation by vapour pressure
+deficit shapes different intra-annual growth patterns of diffuse- and ring-porous
+temperate broadleaves. New Phytol. 233, 2429–2441 (2022).
+3. Cabon, A. et al. Cross-biome synthesis of source versus sink limits to tree growth.
+Science 376, 758–761 (2022).
+4. D'Orangeville, L. et al. Drought timing and local climate determine the sensitivity of
+eastern temperate forests to drought. Glob. Chang. Biol. 24, 2339–2351 (2018).
+5. Helcoski, R. et al. Growing season moisture drives interannual variation in woody productivity of a temperate deciduous forest. New Phytol. 223, 1204–1216 (2019).
+
+Other citations (Ailene and Janneke):
+1. Anderson-Teixeira, K. J. et al. Joint effects of climate, tree size, and year on annual tree growth derived from tree-ring records of ten globally distributed forests. Glob. Chang. Biol. 28, 245–266 (2022).
+2. Banbury Morgan, R. et al. Global patterns of forest autotrophic carbon fluxes. Glob. Chang. Biol. 27, 2840–2855 (2021).
+3. Churkina, G., Schimel, D., Braswell, B. H. \& Xiao, X. Spatial analysis of growing season length control over net ecosystem exchange. Glob. Chang. Biol. 11, 1777–1787 (2005).
+
 ## Previous weeks ... 
 
 ### Week 6 (Monday, 28 Nov at 16:30/10:30/7:30)
