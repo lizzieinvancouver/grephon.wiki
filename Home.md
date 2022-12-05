@@ -4,6 +4,28 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next week!
 
+### Week 8 (Monday, 12 Dec at 16:30/10:30/7:30) 
+
+Tasks are two-fold:
+1. Read at least one paper from the list below (please let everyone know what you're reading to avoid duplication) and prepare a very short summary of its relevance for the group. Some of the articles I have added [here](https://github.com/lizzieinvancouver/grephon/tree/main/articles), but not all. 
+2. Come up with at least two ideas of what this group could work on next (examples include but are not limited to: a perspectives paper on XX topic, a synthetic review of YY, the most critical experiment for this topic that a MSc student could do this spring). You can also provide a list of ideas of what is needed in the general area of Grephon that this group should probably not do, but would be worth jotting down while we're thinking of it. 
+
+Articles to read (in the order they appeared in my inbox):
+1. Etzold S, Sterck F, Bose AK, Braun S, Buchmann N, Eugster W, Gessler A, Kahmen A, Peters RL, Vitasse Y. 2021. Number of growth days and not length of the growth period determines radial stem growth of temperate trees. Ecology Letters.
+2. Piao et al. 2019. [Plant phenology and global climate change: Current progresses and challenges](https://onlinelibrary.wiley.com/doi/abs/10.1111/gcb.14619) Global Change Biology.
+3. Clark et al. 2013. The seasonal timing of warming that controls onset of the growing season. Global Change Biology. 
+4. Knott et al. pre-print. Phenological response to climate variation in a northern red oak plantation: Links to survival and productivity. Ecology
+5. D'Orangeville, L. et al. Drought timing and local climate determine the sensitivity of
+eastern temperate forests to drought. Glob. Chang. Biol. 24, 2339–2351 (2018).
+6. Helcoski, R. et al. Growing season moisture drives interannual variation in woody productivity of a temperate deciduous forest. New Phytol. 223, 1204–1216 (2019).
+7. Tumajer, J., Scharnweber, T., Smiljanic, M. \& Wilmking, M. Limitation by vapour pressure deficit shapes different intra-annual growth patterns of diffuse- and ring-porous temperate broadleaves. New Phytol. 233, 2429–2441 (2022).
+
+Others ... (maybe not top to review):
+1. Clark et al. 2014. Tree phenology responses to winter chilling, spring warming, at north and south range limits. Functional Ecology. 
+
+
+## Previous weeks ... 
+
 ### Week 7 (Monday, 5 Dec at 16:30/10:30/7:30)
 
 Bring your best evidence that growing season length and growth (or carbon storage, or related metric) are related for trees!
@@ -18,9 +40,7 @@ Bring your best evidence that growing season length and growth (or carbon storag
 Other citations (Frederik and Lizzie):
 1. Keenan, T. F. et al. Net carbon uptake has increased through warming-induced changes in temperate forest phenology
 2. Zweifel, R. et al. Why trees grow at night. New Phytol. 231, 2174–2185 (2021).
-3. Tumajer, J., Scharnweber, T., Smiljanic, M. \& Wilmking, M. Limitation by vapour pressure
-deficit shapes different intra-annual growth patterns of diffuse- and ring-porous
-temperate broadleaves. New Phytol. 233, 2429–2441 (2022).
+3. Tumajer, J., Scharnweber, T., Smiljanic, M. \& Wilmking, M. Limitation by vapour pressure deficit shapes different intra-annual growth patterns of diffuse- and ring-porous temperate broadleaves. New Phytol. 233, 2429–2441 (2022).
 4. Cabon, A. et al. Cross-biome synthesis of source versus sink limits to tree growth.
 Science 376, 758–761 (2022).
 5. D'Orangeville, L. et al. Drought timing and local climate determine the sensitivity of
@@ -31,8 +51,6 @@ Other citations (Ailene and Janneke):
 1. Anderson-Teixeira, K. J. et al. Joint effects of climate, tree size, and year on annual tree growth derived from tree-ring records of ten globally distributed forests. Glob. Chang. Biol. 28, 245–266 (2022).
 2. Banbury Morgan, R. et al. Global patterns of forest autotrophic carbon fluxes. Glob. Chang. Biol. 27, 2840–2855 (2021).
 3. Churkina, G., Schimel, D., Braswell, B. H. \& Xiao, X. Spatial analysis of growing season length control over net ecosystem exchange. Glob. Chang. Biol. 11, 1777–1787 (2005).
-
-## Previous weeks ... 
 
 ### Week 6 (Monday, 28 Nov at 16:30/10:30/7:30)
 
@@ -86,4 +104,4 @@ Read [Zohner et al. preprint](https://github.com/lizzieinvancouver/grephon/blob/
 
 ## Upcoming ...
 
-### Week 8 (Monday, 12 Dec at 16:30/10:30/7:30) 
+### Stay tuned!
