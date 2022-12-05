@@ -6,11 +6,11 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ### Week 8 (Monday, 12 Dec at 16:30/10:30/7:30) 
 
-Tasks are two-fold:
+**Tasks are two-fold:**
 1. Read at least one paper from the list below (please let everyone know what you're reading to avoid duplication) and prepare a very short summary of its relevance for the group. Some of the articles I have added [here](https://github.com/lizzieinvancouver/grephon/tree/main/articles), but not all. 
-2. Come up with at least two ideas of what this group could work on next (examples include but are not limited to: a perspectives paper on XX topic, a synthetic review of YY, the most critical experiment for this topic that a MSc student could do this spring). You can also provide a list of ideas of what is needed in the general area of Grephon that this group should probably not do, but would be worth jotting down while we're thinking of it. 
+2. Come up with at least two ideas of what this group could work on next (examples include but are not limited to: a perspectives paper on XX topic, a synthetic review of YY, the most critical experiment for this topic that a MSc student could do this spring). You can also provide a list of ideas of what is needed in the general area of Grephon that this group should probably not do, but would be worth jotting down while we're thinking of it. **Email them to Lizzie by 10am the day of Grephon (12 Dec).** 
 
-Articles to read (in the order they appeared in my inbox):
+**Articles to read** (in the order they appeared in my inbox):
 1. Etzold S, Sterck F, Bose AK, Braun S, Buchmann N, Eugster W, Gessler A, Kahmen A, Peters RL, Vitasse Y. 2021. Number of growth days and not length of the growth period determines radial stem growth of temperate trees. Ecology Letters.
 2. Piao et al. 2019. [Plant phenology and global climate change: Current progresses and challenges](https://onlinelibrary.wiley.com/doi/abs/10.1111/gcb.14619) Global Change Biology.
 3. Clark et al. 2013. The seasonal timing of warming that controls onset of the growing season. Global Change Biology. 
