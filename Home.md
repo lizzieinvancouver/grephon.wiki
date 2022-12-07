@@ -11,14 +11,14 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 2. Come up with at least two ideas of what you think this group should work on next (examples include but are not limited to: a perspectives paper on XX topic, a synthetic review of YY, the most critical experiment for this topic that a MSc student could do this spring). You can also provide a list of ideas of what is needed in the general area of Grephon that this group should probably not do, but would be worth jotting down while we're thinking of it. **Email them to Lizzie by 10am the day of Grephon (12 Dec).** 
 
 **Articles to read** (in the order they appeared in my inbox):
-1. Etzold S, Sterck F, Bose AK, Braun S, Buchmann N, Eugster W, Gessler A, Kahmen A, Peters RL, Vitasse Y. 2021. Number of growth days and not length of the growth period determines radial stem growth of temperate trees. Ecology Letters.
-2. Piao et al. 2019. [Plant phenology and global climate change: Current progresses and challenges](https://onlinelibrary.wiley.com/doi/abs/10.1111/gcb.14619) Global Change Biology.
-3. Clark et al. 2013. The seasonal timing of warming that controls onset of the growing season. Global Change Biology. 
-4. Knott et al. pre-print. Phenological response to climate variation in a northern red oak plantation: Links to survival and productivity. Ecology
-5. D'Orangeville, L. et al. Drought timing and local climate determine the sensitivity of
+1. (Ruben) Etzold S, Sterck F, Bose AK, Braun S, Buchmann N, Eugster W, Gessler A, Kahmen A, Peters RL, Vitasse Y. 2021. Number of growth days and not length of the growth period determines radial stem growth of temperate trees. Ecology Letters.
+2. (Janneke) Piao et al. 2019. [Plant phenology and global climate change: Current progresses and challenges](https://onlinelibrary.wiley.com/doi/abs/10.1111/gcb.14619) Global Change Biology.
+3. (Cat) Clark et al. 2013. The seasonal timing of warming that controls onset of the growing season. Global Change Biology. 
+4. (Kavya) Knott et al. pre-print. Phenological response to climate variation in a northern red oak plantation: Links to survival and productivity. Ecology
+5. (Frederik) D'Orangeville, L. et al. Drought timing and local climate determine the sensitivity of
 eastern temperate forests to drought. Glob. Chang. Biol. 24, 2339–2351 (2018).
 6. Helcoski, R. et al. Growing season moisture drives interannual variation in woody productivity of a temperate deciduous forest. New Phytol. 223, 1204–1216 (2019).
-7. Tumajer, J., Scharnweber, T., Smiljanic, M. \& Wilmking, M. Limitation by vapour pressure deficit shapes different intra-annual growth patterns of diffuse- and ring-porous temperate broadleaves. New Phytol. 233, 2429–2441 (2022).
+7. (Alana) Tumajer, J., Scharnweber, T., Smiljanic, M. \& Wilmking, M. Limitation by vapour pressure deficit shapes different intra-annual growth patterns of diffuse- and ring-porous temperate broadleaves. New Phytol. 233, 2429–2441 (2022).
 
 Others ... (maybe not top to review):
 1. Clark et al. 2014. Tree phenology responses to winter chilling, spring warming, at north and south range limits. Functional Ecology. 
