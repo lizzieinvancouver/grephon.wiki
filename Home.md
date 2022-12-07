@@ -17,7 +17,7 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 4. (Kavya) Knott et al. pre-print. Phenological response to climate variation in a northern red oak plantation: Links to survival and productivity. Ecology
 5. (Frederik) D'Orangeville, L. et al. Drought timing and local climate determine the sensitivity of
 eastern temperate forests to drought. Glob. Chang. Biol. 24, 2339–2351 (2018).
-6. Helcoski, R. et al. Growing season moisture drives interannual variation in woody productivity of a temperate deciduous forest. New Phytol. 223, 1204–1216 (2019).
+6. (Lizzie or Ailene) Helcoski, R. et al. Growing season moisture drives interannual variation in woody productivity of a temperate deciduous forest. New Phytol. 223, 1204–1216 (2019).
 7. (Alana) Tumajer, J., Scharnweber, T., Smiljanic, M. \& Wilmking, M. Limitation by vapour pressure deficit shapes different intra-annual growth patterns of diffuse- and ring-porous temperate broadleaves. New Phytol. 233, 2429–2441 (2022).
 
 Others ... (maybe not top to review):
