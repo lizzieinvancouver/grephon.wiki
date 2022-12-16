@@ -3,6 +3,13 @@ Welcome to the grephon wiki!
 We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next week!
+See you in January! Date TBD.
+
+For now, please check your email for links to ... 
+* Fill out the when2meet (ASAP) -- we'll plan to meet for every week to start
+* Fill out the brainstorming board (set up a Lucid account) by 21 December 2022 with your ideas of what could go in review paper, these may be ones you already sent and/or new ones. 
+
+## Previous weeks ... 
 
 ### Week 8 (Monday, 12 Dec at 16:30/10:30/7:30) 
 
@@ -24,7 +31,6 @@ Others ... (maybe not top to review):
 1. Clark et al. 2014. Tree phenology responses to winter chilling, spring warming, at north and south range limits. Functional Ecology. 
 
 
-## Previous weeks ... 
 
 ### Week 7 (Monday, 5 Dec at 16:30/10:30/7:30)
 
