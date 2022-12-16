@@ -7,7 +7,7 @@ See you in January! Date TBD.
 
 For now, please check your email for links to ... 
 * Fill out the when2meet (ASAP) -- we'll plan to meet for every week to start
-* Fill out the brainstorming board (set up a Lucid account) by 21 December 2022 with your ideas of what could go in review paper, these may be ones you already sent and/or new ones. 
+* Fill out the brainstorming board (set up a Lucid account) by 21 December 2022 with your ideas of what could go in review paper, these may be ones you already sent and/or new ones (I set mine up as a certain color, but feel free to organize however you like and if you see notes by others you want to group, move etc. -- go for it). 
 
 ## Previous weeks ... 
 
