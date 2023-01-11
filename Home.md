@@ -3,11 +3,13 @@ Welcome to the grephon wiki!
 We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next week!
-See you in January! Date TBD.
+See you in January! Two meetings ...
+
+Week 9 (Monday, 16 Jan at 16:30/10:30/7:30) 
+Week 10 (Monday, 30 Jan at 16:30/10:30/7:30) 
 
 For now, please check your email for links to ... 
-* Fill out the when2meet (ASAP) -- we'll plan to meet for every week to start
-* Fill out the brainstorming board (set up a Lucid account) by 21 December 2022 with your ideas of what could go in review paper, these may be ones you already sent and/or new ones (I set mine up as a certain color, but feel free to organize however you like and if you see notes by others you want to group, move etc. -- go for it). 
+* Fill out the brainstorming board (set up a Lucid account) by NOW with your ideas of what could go in review paper, these may be ones you already sent and/or new ones (I set mine up as a certain color, but feel free to organize however you like and if you see notes by others you want to group, move etc. -- go for it). 
 
 ## Previous weeks ... 
 
