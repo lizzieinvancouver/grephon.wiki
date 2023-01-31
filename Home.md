@@ -2,16 +2,34 @@ Welcome to the grephon wiki!
 
 We're reading about tree phenology and growth relationships this fall. Yay!
 
-## Next week!
-See you in January! Two meetings ...
+## Next week! TBA for timing ... 
 
-* Week 9 (Monday, 16 Jan at 16:30/10:30/7:30) 
-* Week 10 (Monday, 30 Jan at 16:30/10:30/7:30) 
+**TO DO everyone** -- Please come up with an organizing set of answers to why or why not are growing season length and growth relative? (e.g., levels at which we may not see a response or reasons or mechanisms or any other grouping/organizing scheme you like)
 
-For now, please check your email for links to ... 
-* Fill out the brainstorming board (set up a Lucid account) by NOW with your ideas of what could go in review paper, these may be ones you already sent and/or new ones (I set mine up as a certain color, but feel free to organize however you like and if you see notes by others you want to group, move etc. -- go for it). 
+* scheduling -- we'll stick with Mondays at same time but Lizzie will figure out which weeks work
+* organizing info from Lucidboard (Kavya will work on this!)
+* Take the yellow post it from today's meeting and make it into a visual of any sort (Ruben will work on this)
+* Janneke will get an answer from chatGPT 
+
+
 
 ## Previous weeks ... 
+
+Two meetings in January have come and gone. Check out the lucidboard (link not here since this is public) to see what happened. 
+
+### Week 10 (Monday, 30 Jan at 16:30/10:30/7:30) 
+
+We focused on answering: What is the logic/reasoning for there is a relationship or there is not a relationship between season length and growth (see big yellow post it)... 
+
+We all agree on some figures: 
+* Conceptual model figures
+* Experimental designs
+* Data availability figure
+
+### Week 9 (Monday, 16 Jan at 16:30/10:30/7:30) 
+
+* Fill out the brainstorming board (set up a Lucid account) by NOW with your ideas of what could go in review paper, these may be ones you already sent and/or new ones (I set mine up as a certain color, but feel free to organize however you like and if you see notes by others you want to group, move etc. -- go for it). 
+
 
 ### Week 8 (Monday, 12 Dec at 16:30/10:30/7:30) 
 
