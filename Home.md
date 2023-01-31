@@ -4,7 +4,7 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next week! TBA for timing ... 
 
-**TO DO everyone** -- Please come up with an organizing set of answers to why or why not are growing season length and growth relative? (e.g., levels at which we may not see a response or reasons or mechanisms or any other grouping/organizing scheme you like)
+**TO DO everyone** -- Please come up with an organizing scheme to group the set of answers to why or why not are growing season length and growth relative? (e.g., levels at which we may not see a response or reasons or mechanisms or any other grouping/organizing scheme you like)
 
 * scheduling -- we'll stick with Mondays at same time but Lizzie will figure out which weeks work
 * organizing info from Lucidboard (Kavya will work on this!)
