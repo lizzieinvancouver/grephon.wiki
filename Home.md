@@ -2,7 +2,7 @@ Welcome to the grephon wiki!
 
 We're reading about tree phenology and growth relationships this fall. Yay!
 
-## Next week! TBA for timing ... 
+## Next week!  Feb 20, 2023 16:30/10:30/7:30
 
 **TO DO everyone** -- Please come up with an organizing scheme to group the set of answers to why or why not are growing season length and growth relative? (e.g., levels at which we may not see a response or reasons or mechanisms or any other grouping/organizing scheme you like)
 
@@ -11,7 +11,12 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 * Take the yellow post it from today's meeting and make it into a visual of any sort (Ruben will work on this)
 * Janneke will get an answer from chatGPT 
 
-
+## Upcoming meetings ...
+        Feb 20, 2023 16:30/10:30/7:30
+        Mar 13, 2023 16:30/11:30/8:30 ** Lizzie will likely arrive at 5pm **
+        Mar 20, 2023 16:30/11:30/8:30
+        Apr 10, 2023 16:30/10:30/7:30
+        Apr 24, 2023 16:30/10:30/7:30
 
 ## Previous weeks ... 
 
