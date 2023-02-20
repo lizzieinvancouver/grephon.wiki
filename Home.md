@@ -3,7 +3,7 @@ Welcome to the grephon wiki!
 We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next time!
-**Everyone: **Write a short paragraph answer for your discipline/field: do longer growing seasons lead to more tree growth? (whatever you feel your discipline/field is, could be: phenology team; tree ring team; community team; hydrology team). Consider _assumptions, approaches, scales and expectations_… what has your field looked at so far related to this?  
+**Everyone** Write a short paragraph answer for your discipline/field: do longer growing seasons lead to more tree growth? (whatever you feel your discipline/field is, could be: phenology team; tree ring team; community team; hydrology team). Consider _assumptions, approaches, scales and expectations_… what has your field looked at so far related to this?  
 * BONUS: At what scale and for which species would you (your field) expect to SEE this relationship? 
 
 
