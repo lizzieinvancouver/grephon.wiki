@@ -17,7 +17,7 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ### Week 11 (Feb 20, 2023 16:30/10:30/7:30) 
 
-We went through proposals on the LucidBoard for how to organize 'why would trees grow more (or not) with longer growing seasons.'
+We went through proposals on the LucidBoard for how to organize 'why would trees grow more (or not) with longer growing seasons?'
 
 Kavya opened with three themes: 
 * constraints
