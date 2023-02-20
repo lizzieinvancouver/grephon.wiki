@@ -43,7 +43,7 @@ We started discussing what key subheadings would be in the paper: Why we might e
 What to do next?
 * Go towards an outline … which organizing framework do we want? Or punt to when we have more time?
 * Semi-related: Crystallize hypotheses we have …
-* Go back to literature (Lizzie's suggestion, smartly vetoed)
+* Go back to literature (Lizzie's suggestion, smartly vetoed) -- but [a few notes here](https://github.com/lizzieinvancouver/grephon/wiki/Reviewing-the-literature...)
 * Design an experiment (Lizzie's suggestion, not mentioned)
 * Analyse data (Frederik/Cat/dendrometers from Loik/maps)
 
