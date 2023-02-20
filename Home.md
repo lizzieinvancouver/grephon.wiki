@@ -2,7 +2,54 @@ Welcome to the grephon wiki!
 
 We're reading about tree phenology and growth relationships this fall. Yay!
 
-## Next week!  Feb 20, 2023 16:30/10:30/7:30
+## Next time!
+**Everyone: **Write a short paragraph answer for your discipline/field: do longer growing seasons lead to more tree growth? (whatever you feel your discipline/field is, could be: phenology team; tree ring team; community team; hydrology team). Consider _assumptions, approaches, scales and expectations_… what has your field looked at so far related to this?  
+* BONUS: At what scale and for which species would you (your field) expect to SEE this relationship? 
+
+
+## Upcoming meetings ...
+        Mar 13, 2023 16:30/11:30/8:30 ** Lizzie will likely arrive at 5pm **
+        Mar 20, 2023 16:30/11:30/8:30
+        Apr 10, 2023 16:30/10:30/7:30
+        Apr 24, 2023 16:30/10:30/7:30
+
+## Previous weeks ... 
+
+### Week 11 (Feb 20, 2023 16:30/10:30/7:30) 
+
+We went through proposals on the LucidBoard for how to organize 'why would trees grow more (or not) with longer growing seasons.'
+
+Kavya opened with three themes: 
+* constraints
+* measured the wrong thing
+* scale (both spatial/temporal and individual scaling to community level)
+
+We noticed more clearly that reasons break down into physiological mechanisms versus community ecology (e.g., competition) mechanisms and wondered briefly if we can tell these apart. (Maybe this is part of what make us original - physiological to community perspectives?)
+
+Alana mentioned we're missing some nitty-gritty stuff but perhaps because we don't actually know it. 
+
+We veered around the following topics:
+* Do we have predictions for different species? (Evergreen vs. deciduous; early-successional species would respond more; shrubs would respond more; maybe bracket by height (different limitations due to cellular stuff)). Oak species in Europe don’t seem to senesce in fall so maybe they benefit more … 
+* Evergreen — phenology is usually leafout of new leaves, not when they start growing 
+* Do evergreens leafout more variably than deciduous? 
+* Most tree ring data is conifers; except oaks are well studied
+* Dry deciduous vs. cold deciduous … 
+
+We started discussing what key subheadings would be in the paper: Why we might expect increased growth with an increased growth?
+*  Constraints … Temperature , Drought/VPD (frame as precipitation), Season length (they can’t extend much), resources (nitrogen/light) — mediated via competition
+* Can we find systems where the second limiting factor (after temperature/time) is the biggest leap (between first and second limiting factor)?
+* Can we organize dendro studies vs. studies of communities vs. experiments …
+
+What to do next?
+* Go towards an outline … which organizing framework do we want? Or punt to when we have more time?
+* Semi-related: Crystallize hypotheses we have …
+* Go back to literature (Lizzie's suggestion, smartly vetoed)
+* Design an experiment (Lizzie's suggestion, not mentioned)
+* Analyse data (Frederik/Cat/dendrometers from Loik/maps)
+
+We all agreed we need to focus on the outline before we go back to literature. 
+
+### Week 10 (Monday, 30 Jan at 16:30/10:30/7:30) 
 
 **TO DO everyone** -- Please come up with an organizing scheme to group the set of answers to why or why not are growing season length and growth related? (e.g., levels at which we may not see a response or reasons or mechanisms or any other grouping/organizing scheme you like)
 
@@ -11,18 +58,7 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 * Take the yellow post it from today's meeting and make it into a visual of any sort (Ruben will work on this)
 * Janneke will get an answer from chatGPT 
 
-## Upcoming meetings ...
-        Feb 20, 2023 16:30/10:30/7:30
-        Mar 13, 2023 16:30/11:30/8:30 ** Lizzie will likely arrive at 5pm **
-        Mar 20, 2023 16:30/11:30/8:30
-        Apr 10, 2023 16:30/10:30/7:30
-        Apr 24, 2023 16:30/10:30/7:30
-
-## Previous weeks ... 
-
 Two meetings in January have come and gone. Check out the lucidboard (link not here since this is public) to see what happened. 
-
-### Week 10 (Monday, 30 Jan at 16:30/10:30/7:30) 
 
 We focused on answering: What is the logic/reasoning for there is a relationship or there is not a relationship between season length and growth (see big yellow post it)... 
 
