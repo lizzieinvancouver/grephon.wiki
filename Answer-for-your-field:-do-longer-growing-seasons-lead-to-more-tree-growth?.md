@@ -6,30 +6,37 @@ Put your short paragraphs/etc. here...
 
 * **Alana's Physiology version** Yes! Under ideal conditions I think that seems logical, or at least I can’t think of a reason why not.
 
-Two main things about how early phenology might not mean more growth:
-1.	What is the growing season? Counting every day >5-10 °C as the # of “growing degree days” may be overly simplistic. We may need to count days between thermal extremes, say 10-35 °C, as the number of growing degree days. Humidity appears to be a factor too. My guess is that because humidity is related to maintenance of turgor, it is more species/clade-specific because turgor depends on capacitance and the ability of plants to manipulate osmotic concentration. But, maybe we do need to count “growing condition days”? We can probably pick a good range to count true growing season length because there’s a lot of research on the conditions for cell division and expansion.
+                         But things are not so ideal these days. Two main things about how early phenology might not mean more growth:
+   1.	What is the growing season? Counting every day >5-10 °C as the # of “growing degree days” may be overly simplistic. We may need to count days between thermal extremes, say 10-35 °C, as the number of growing degree days. Humidity appears to be a factor too. My guess is that because humidity is related to maintenance of turgor, it is more species/clade-specific because turgor depends on capacitance and the ability of plants to manipulate osmotic concentration. But, maybe we do need to count “growing condition days”? We can probably pick a good range to count true growing season length because there’s a lot of research on the conditions for cell division and expansion.
 ![growing season](https://user-images.githubusercontent.com/35076544/224149083-50335bc2-09db-49dc-af25-bfef402198f4.jpg)
-2.	Although trees can continue to photosynthesize under hot and dry temperatures, growth can still be limited due to physiological (membrane and cell wall biochemistry) and biophysical (force to do work) limits to cell expansion and division. Cell expansion is limited in 2 ways:
+
+
+   2.	Although trees can continue to photosynthesize under hot and dry temperatures, growth can still be limited due to physiological (membrane and cell wall biochemistry) and biophysical (force to do work) limits to cell expansion and division. Cell expansion is limited in 2 ways:
 a.	Through turgor pressure. The elastic polysaccharides (polymers) in cell walls need to slip apart to allow for expansion. This is not slow and steady, pressure in the cell sap must build until the yield threshold for the polymers to relax, separate and slide. It takes force to initiate elasticity. It is exactly like a balloon where at first it is hard to blow, then once it starts expanding, it’s easy. That takes water availability and humidity
-Cosgrove, D.J., 1987. Wall relaxation and the driving forces for cell expansive growth. Plant physiology, 84(3), pp.561-564. 
-Cosgrove, D.J., Van Volkenburgh, E. and Cleland, R.E., 1984. Stress relaxation of cell walls and the yield threshold for growth. Planta, 162(1), pp.46-54. 
 
-b.	Through thermal constraints. Two things. The production of new cell wall during expansion has a pretty narrow thermal range, if I remember right it was ~8-32°C. The same thermal constraints to wall production are part of this, but also the division of membranes including those of vacuoles and the membranes of organelles - even though tracheids and vessels end up dead, they have to be alive first.
+> * Cosgrove, D.J., 1987. Wall relaxation and the driving forces for cell expansive growth. Plant physiology, 84(3), pp.561-564. 
 
-Peters, R.L., Steppe, K., Cuny, H.E., De Pauw, D.J., Frank, D.C., Schaub, M., Rathgeber, C.B., Cabon, A. and Fonti, P., 2021. Turgor–a limiting factor for radial growth in mature conifers along an elevational gradient. New Phytologist, 229(1), pp.213-229. 
+> * Cosgrove, D.J., Van Volkenburgh, E. and Cleland, R.E., 1984. Stress relaxation of cell walls and the yield threshold for growth. Planta, 162(1), pp.46-54. 
 
-Zweifel, R., Sterck, F., Braun, S., Buchmann, N., Eugster, W., Gessler, A., Häni, M., Peters, R.L., Walthert, L., Wilhelm, M. and Ziemińska, K., 2021. Why trees grow at night. New Phytologist, 231(6), pp.2174-2185. 
+b.	Through thermal constraints. Two things. The production of new cell wall during expansion has a pretty narrow thermal range, if I remember right it was ~8-32°C. The same thermal constraints to wall production are part of this, but also the division of membranes including those of vacuoles and the membranes of organelles - even though tracheids and vessels end up dead, they have to be alive first. 
 
-Palacio, S., Hoch, G., Sala, A., Körner, C. and Millard, P., 2013. Does carbon storage limit tree growth?. New Phytologist, 201: 1096–1100. 
+Limits to cell expansion may keep biomass production high even if radial growth is lower, however limits to cell division also matter and would reduce both radial growth and the structural parts of wood-biomass. But photosynthesis is still happening, it is possible that no real increase in growth could mean that the carbon is moving elsewhere in the tree or forest.
 
-Boyer JS. 1970. Leaf enlargement and metabolic rates in corn, soybean, and sunflower at various leaf water potentials. Plant Physiology, 46: 233–235. 
+> * Peters, R.L., Steppe, K., Cuny, H.E., De Pauw, D.J., Frank, D.C., Schaub, M., Rathgeber, C.B., Cabon, A. and Fonti, P., 2021. Turgor–a limiting factor for radial growth in mature conifers along an elevational gradient. New Phytologist, 229(1), pp.213-229. 
 
-Hsiao TC, Acevedo E. 1974. Plant responses to water deficits, water-use efficiency, and drought resistance. Agricultural Meteorology, 14: 59–84. 
+> * Zweifel, R., Sterck, F., Braun, S., Buchmann, N., Eugster, W., Gessler, A., Häni, M., Peters, R.L., Walthert, L., Wilhelm, M. and Ziemińska, K., 2021. Why trees grow at night. New Phytologist, 231(6), pp.2174-2185. 
 
-Dosio GAA, Tardieu F, Turc O. 2011. Floret initiation, tissue expansion and carbon availability at the meristem of the sunflower capitulum as affected by water or light deficits. New Phytologist, 189: 94–105. 
+> * Palacio, S., Hoch, G., Sala, A., Körner, C. and Millard, P., 2013. Does carbon storage limit tree growth?. New Phytologist, 201: 1096–1100. 
 
-Muller B, Pantin F,G_enardM,Turc O, Freixes S, Piques M,Gibon Y. 2011. Water deficits uncouple growth from photosynthesis, increase C content, and modify the relationships between C and growth in sink organs. Journal of Experimental Botany, 62: 1715–1729. 
+> * Boyer JS. 1970. Leaf enlargement and metabolic rates in corn, soybean, and sunflower at various leaf water potentials. Plant Physiology, 46: 233–235. 
 
-Limits to cell expansion may keep biomass production high even if radial growth is lower, however limits to cell division also matter and would reduce both radial growth and the structural parts of wood-biomass. 
-But photosynthesis is still happening, it is possible that no real increase in growth could mean that the carbon is moving elsewhere in the tree or forest.
+> * Hsiao TC, Acevedo E. 1974. Plant responses to water deficits, water-use efficiency, and drought resistance. Agricultural Meteorology, 14: 59–84. 
+
+> * Dosio GAA, Tardieu F, Turc O. 2011. Floret initiation, tissue expansion and carbon availability at the meristem of the sunflower capitulum as affected by water or light deficits. New Phytologist, 189: 94–105. 
+
+> * Muller B, Pantin F,G_enardM,Turc O, Freixes S, PiquesM,Gibon Y. 2011. Water deficits uncouple growth from photosynthesis, increase C content, and modify the relationships between C and growth in sink organs. Journal of Experimental Botany, 62: 1715–1729. 
+
+
+
+
 
