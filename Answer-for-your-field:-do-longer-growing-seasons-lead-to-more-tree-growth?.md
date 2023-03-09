@@ -4,7 +4,7 @@ Put your short paragraphs/etc. here...
 * **Community perspective by Lizzie** (as I expect others may take this perspective too): sure, but -- dang -- is the world complex in community ecology. Longer seasons should mean more resources for plant to use and thus grow more (but maybe they don't due to drought etc. -- I am a community ecologist and now plan to ignore this problem). However, plant competition means that these responses may be very different across species: some species may really benefit from this, while others not so much. Further, the species that benefit a lot from a longer growing season should experience enhanced intraspecific competition, which might mean ... err, I am not really sure. 
 
 
-* **Alana's Pysiology version** Yes! Under ideal conditions I think that seems logical, or at least I can’t think of a reason why not.
+* **Alana's Physiology version** Yes! Under ideal conditions I think that seems logical, or at least I can’t think of a reason why not.
 
 Two main things about how early phenology might not mean more growth:
 1.	What is the growing season? Counting every day >5-10 °C as the # of “growing degree days” may be overly simplistic. We may need to count days between thermal extremes, say 10-35 °C, as the number of growing degree days. Humidity appears to be a factor too. My guess is that because humidity is related to maintenance of turgor, it is more species/clade-specific because turgor depends on capacitance and the ability of plants to manipulate osmotic concentration. But, maybe we do need to count “growing condition days”? We can probably pick a good range to count true growing season length because there’s a lot of research on the conditions for cell division and expansion.
