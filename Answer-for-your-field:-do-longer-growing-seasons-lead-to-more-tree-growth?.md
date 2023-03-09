@@ -19,7 +19,7 @@ a.	Through turgor pressure. The elastic polysaccharides (polymers) in cell walls
 
 b.	Through thermal constraints. Two things. The production of new cell wall during expansion has a pretty narrow thermal range, if I remember right it was ~8-32°C. The same thermal constraints to wall production are part of this, but also the division of membranes including those of vacuoles and the membranes of organelles - even though tracheids and vessels end up dead, they have to be alive first. 
 
-Limits to cell expansion may keep biomass production high even if radial growth is lower, however limits to cell division also matter and would reduce both radial growth and the structural parts of wood-biomass. But photosynthesis is still happening, it is possible that no real increase in growth could mean that the carbon is moving elsewhere in the tree or forest.
+Limits to cell expansion may keep biomass production high even if radial growth is lower, however limits to cell division also matter and would reduce both radial growth and the structural parts of wood-biomass. But photosynthesis is still happening, it is possible that no real increase in growth could mean that the carbon is moving elsewhere in the tree or forest. Hmmm, I am also not sure. Sometime conditions for growth may be favored, sometimes not. Maybe we are just counting the growing season wrong. And is growth just trunk radii anyhow?
 
 > * Peters, R.L., Steppe, K., Cuny, H.E., De Pauw, D.J., Frank, D.C., Schaub, M., Rathgeber, C.B., Cabon, A. and Fonti, P., 2021. Turgor–a limiting factor for radial growth in mature conifers along an elevational gradient. New Phytologist, 229(1), pp.213-229. 
 
