@@ -38,19 +38,20 @@ Limits to cell expansion may keep biomass production high even if radial growth 
 
 * **Tree Ring perspective:** Traditional view: yes. Nearly across all studies until 2-3 years ago, the idea of increasing temperature and longer growing season boosting growth was, I think, pretty much taken for granted, with the doubts focused on whether increased extremes and disturbances may swamp the net effect. However, two main lines have challenged this, and I don’t think there is a reigning consensus anymore. These are: 1) strong proof that increased growth means shorter lifespan, meaning potentially more growth but less carbon in the ecosystem (ulf’s paper), 2) tipping point and shifting dynamics (e.g. boreal forests shifting long-term responses shown in Loic refugias papers and permafrost degradation many papers, specially Chinese). Overall, my impression is that outlier climate years and disturbance are still considered a way more interesting/relevant and thus growing season effects remain very infrequently considered. 
 
-Combining dendro and other approaches has a big challenge, which is cross talking between approaches. They differ in fundamental objectives/groupings that are very likely to affect their views:
+> Combining dendro and other approaches has a big challenge, which is cross talking between approaches. They differ in fundamental objectives/groupings that are very likely to affect their views:
 
--Dendro research focuses almost exclusively on secondary growth and dominant conifer trees (widespread across cold-adapted systems where competition is less relevant). Satellite and experimental research talk about photosynthesis and mixed species (focus on broadleaves) and a much more diverse set of trees across canopy. 
-- Responses in dendro are intrinsically focused on the individual (how the individuals who survived responded/are responding?), the losers and the newcomers are generally ignored. That contrasts with a whole-canopy- or even seedling- centered approach of remote sensing and experimental.
-- Big advantages of dendro are, as nearly always, that it considers much more relevant timespans for trees, including tipping points, whole demography selection, and accumulative effects that have shown to be highly relevant yet are consistently ignored in other approaches.  
-Field knowns that I may not be widespread knowledge: 
--        Trend of increased growth across some species and ecosystems
--        Increased growth likely linked to reduced maximum timespan (life fast die young)
--        Cold limited responses will likely shift over times (slow change in internal ecosystem dynamics)
--        Increased reports of die-off events linked to drought (Craig Allen’s papers)
-Field unknowns that will be challenging:
--        Nearly no studies consider mechanisms other than secondary growth
--        Strong bias towards cold-limited (tree line conifers) and dominant trees, likely much more positive sensitive to temperature. At least initially.
--         Totally ignoring competition and species shifts/ biotic interactions.
+* Dendro research focuses almost exclusively on secondary growth and dominant conifer trees (widespread across cold-adapted systems where competition is less relevant). Satellite and experimental research talk about photosynthesis and mixed species (focus on broadleaves) and a much more diverse set of trees across canopy. 
+* Responses in dendro are intrinsically focused on the individual (how the individuals who survived responded/are responding?), the losers and the newcomers are generally ignored. That contrasts with a whole-canopy- or even seedling- centered approach of remote sensing and experimental.
+*  Big advantages of dendro are, as nearly always, that it considers much more relevant timespans for trees, including tipping points, whole demography selection, and accumulative effects that have shown to be highly relevant yet are consistently ignored in other approaches.  
+
+* Field knowns that I may not be widespread knowledge: 
+1. Trend of increased growth across some species and ecosystems
+1. Increased growth likely linked to reduced maximum timespan (life fast die young)
+1. Cold limited responses will likely shift over times (slow change in internal ecosystem dynamics)
+1. Increased reports of die-off events linked to drought (Craig Allen’s papers)
+* Field unknowns that will be challenging:
+1. Nearly no studies consider mechanisms other than secondary growth
+1. Strong bias towards cold-limited (tree line conifers) and dominant trees, likely much more positive sensitive to temperature. At least initially.
+1. Totally ignoring competition and species shifts/ biotic interactions.
 
 
