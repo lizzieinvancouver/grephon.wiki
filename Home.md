@@ -2,19 +2,49 @@ Welcome to the grephon wiki!
 
 We're reading about tree phenology and growth relationships this fall. Yay!
 
-## Next time! 
-**Everyone:** Write a short paragraph answer for your discipline/field: do longer growing seasons lead to more tree growth? (whatever you feel your discipline/field is, could be: phenology team; tree ring team; community team; hydrology team). Consider _assumptions, approaches, scales and expectations_… what has your field looked at so far related to this?  
-* BONUS: At what scale and for which species would you (your field) expect to SEE this relationship? 
-
-DUE: 9 March 2023 -- [post here](https://github.com/lizzieinvancouver/grephon/wiki/Answer-for-your-field:-do-longer-growing-seasons-lead-to-more-tree-growth%3F)
-
 ## Upcoming meetings ...
-        Mar 13, 2023 16:30/11:30/8:30 ** Lizzie will likely arrive at 5pm **
         Mar 20, 2023 16:30/11:30/8:30
         Apr 10, 2023 16:30/10:30/7:30
         Apr 24, 2023 16:30/10:30/7:30
 
+**Scheduling update!** 10-11 April will be two days to work on the outline. 
+
+## Next time ...
+Next week is I review PhenoFit
+
+
+
 ## Previous weeks ... 
+
+## Week 12 -- 13 March 2023
+
+**Everyone:** Write a short paragraph answer for your discipline/field: do longer growing seasons lead to more tree growth? (whatever you feel your discipline/field is, could be: phenology team; tree ring team; community team; hydrology team). Consider _assumptions, approaches, scales and expectations_… what has your field looked at so far related to this?  
+* BONUS: At what scale and for which species would you (your field) expect to SEE this relationship? 
+
+Done here: [post here](https://github.com/lizzieinvancouver/grephon/wiki/Answer-for-your-field:-do-longer-growing-seasons-lead-to-more-tree-growth%3F)
+
+- FIA data (according to Cat) shows growth is slowing down in managed forests. 
+- Divergence problem in tree rings
+- Do we want to cover whether seasons are really extending? 
+	-> Yes! Some examples of complexities: species/populations differences, defoliation in the middle or whenever in the season, frost events (e.g., when the first flush is lost)
+	-> Do we want to categorize previous work on whether they did this well?
+- Which approaches assume longer seasons = more growth? Land surface models do (Lizzie thinks), NCS models often do not
+- Why growth does not increase:
+	- Something else is limiting
+	- Constraints 
+- "species that benefit a lot from a longer growing season should experience enhanced intraspecific competition, which might mean" ... no one knew. 
+- what is the resource of time? If it's temperature and you think that temperature is just speeding up the rates of thing then nothing changes and you reach the equilibrium each season. 
+- Are the problems?
+	- Conceptual
+	- Methodological 
+- We agreed on a shorter timeframe for the paper (I think): meaning like a few decades versus the timescale of species turnover in forests. Given we don't have a good grasp of short-term we should probably start at short-term.
+
+-> Where would you see the response?
+	- Cold places with fast-active species like Betula
+	- Trees without photorespiration issues. 
+	- Canopy versus non-canopy trees (but we're not sure which direction)
+
+
 
 ### Week 11 (Feb 20, 2023 16:30/10:30/7:30) 
 
