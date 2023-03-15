@@ -10,7 +10,7 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 **Scheduling update!** 10-11 April will be two days to work on the outline. 
 
 ## Next time ...
-Next week is I review PhenoFit
+Next week is Lizzie
 
 
 
