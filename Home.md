@@ -3,18 +3,30 @@ Welcome to the grephon wiki!
 We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Upcoming meetings ...
-        Mar 20, 2023 16:30/11:30/8:30
-        Apr 10, 2023 16:30/10:30/7:30
+        Apr 10, 2023 16:30/10:30/7:30 * plus April 11
         Apr 24, 2023 16:30/10:30/7:30
 
 **Scheduling update!** 10-11 April will be two days to work on the outline. 
 
 ## Next time ...
-Next week is Lizzie
 
+DUE **6 April** (Thursday): What is the most critical experiment (or observational) study (or a SMALL set of them) to answer how growing season length relates to growth (through a climate change lens)?
 
+[Put your answers here](https://github.com/lizzieinvancouver/grephon/wiki/Answer-to-spring-2023-assignments) or email to Lizzie to do so. 
 
 ## Previous weeks ... 
+
+## Week 13 (20 March 2023)
+
+Lizzie talked about PHENOFIT. Her slides are [here](https://github.com/lizzieinvancouver/grephon/blob/main/notes/presentations/PhenoFit_forGrephon.pdf). 
+
+Some stuff I need to ask Isabelle about or figure out:
+- Prediction of stuff survival etc.
+- Carry-over of biomass/fruit (how does it start each year)?
+- Does the model predict masting?
+- Why no humidity in the transpiration model?
+- Respiration as enzymatic, but not photosynthesis -- why not?
+- How do tell if the model is improving?
 
 ## Week 12 (13 March 2023)
 
