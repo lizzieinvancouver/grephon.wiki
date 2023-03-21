@@ -1,3 +1,9 @@
+# What is the most critical experiment (or observational) study to answer how growing season length relates to growth (through a climate change lens)?
+
+Put your short paragraphs/etc. here...
+
+# Answer for your field: do longer growing seasons lead to more tree growth?
+
 Put your short paragraphs/etc. here...
 
 * **Phenology perspective**: Simplistically: sure! As seasons extend, plant budburst earlier and do not change their budset much so they should grow more. This is what you see in major models such as Isabelle Chuine's PhenoFit. That said, there are complexities. For example, seasons will not always lengthen with more warming due to drought stress or such ... Further, species may vary in how much they shift their seasons, where species with strong photoperiod control such as _Fagus sylvatica_ do not advance budburst as much (however, this brings me to the question of whether we skip all THIS complexity and focus the paper only on places with leafout/budset or colouring data and so we actually are talking about longer seasons). If we skip this though, there's generally just an underlying carbon budget model that means longer season = more growth (the new PhenoFit5 actually is all about a new carbon budget which I could find some slides to try to explain). 
