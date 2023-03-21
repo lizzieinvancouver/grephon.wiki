@@ -1,4 +1,4 @@
-# What is the most critical experiment (or observational) study to answer how growing season length relates to growth (through a climate change lens)?
+# What is the most critical experiment/study to answer how growing season length relates to growth?
 
 Put your short paragraphs/etc. here...
 
