@@ -2,6 +2,8 @@
 
 Put your short paragraphs/etc. here...
 
+* **Alana's experiment**: As you can all probably guess, I want to see an experiment that looks at how growth limitations interact with early growing seasons. I think it's important to do it on mature trees. With unlimited budget, I would combine dendrometers with weekly micro-coring to link cellular development to radial growth, and weekly carbohydrate analysis (leaf, twig, and trunk) to assess photosynthate availability. I also want lots of tiny micro-met stations (3 per tree at least) to assess within-crown climate. I think key manipulations are temperature and VPD because we know more about growth under soil drought. In analyzing the time series, I think it would be very interesting to look at lag effects between growth and the availability of non-structural carbohydrates. Very exciting that the Pfynwald experiment will start manipulating VPD, hopefully someone takes advantage of that to make a micro-core series (1,2,3 - not it).
+
 # Answer for your field: do longer growing seasons lead to more tree growth?
 
 Put your short paragraphs/etc. here...
