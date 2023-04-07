@@ -22,7 +22,7 @@ Lizzie talked about PHENOFIT. Her slides are [here](https://github.com/lizzieinv
 
 Some stuff I need to ask Isabelle about or figure out:
 - Prediction of stuff survival etc.
-- Carry-over of biomass/fruit (how does it start each year). In PHENOFIT 4 no -- just phenology, response to drought (no initial conditions, no biomass). But in PHENOFIT 5 there is 
+- Carry-over of biomass/fruit (how does it start each year). In PHENOFIT 4 no -- just phenology, response to drought (no initial conditions, no biomass). But in PHENOFIT 5 there is carryover. 
 - Does the model predict masting: Yes and no. Not PHENOFIT 4, but yes for PHENOFIT 5 for some species maybe, but still missing which nutrients limit fruit (because she thinks masting is a combination of resource limitation, but not sure which nutrient, and climate from flowering to fruit). So, no, not yet for either version. [Then Inaki said this is similar to the STICS wheat model, where they incorporate flower number (I think), carbon and nitrogen for fruit; Isabelle wanted to know why not P ... wheat is a crop so we assume they have enough P.]
 - Why no humidity in the transpiration model? Air RH does matter to transpiration in the model.
 - Respiration as enzymatic, but not photosynthesis -- why not? There is not photosynthesis (Farquar eqn) in PHENOFIT 5, instead photosynthesis is triggered drought so CO2 only matters through water use efficiency. 
