@@ -1,5 +1,5 @@
 ## Here is the link to the google sheets table
-[https://docs.google.com/spreadsheets/d/15HBDpfOHchhqT_e4riMt1pugFAPiqBhFG0KzkvJ8Ubs/edit#gid=0]
+[Here](https://docs.google.com/spreadsheets/d/15HBDpfOHchhqT_e4riMt1pugFAPiqBhFG0KzkvJ8Ubs/edit#gid=0)
 
 ## Papers to put in the table...
 1. Buermann_etal_2018: Widespread seasonal compensation effects of spring warming on northern plant productivity
