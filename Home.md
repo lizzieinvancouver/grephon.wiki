@@ -10,6 +10,10 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next time ...
 
+## Week 14 (11 April 2023)
+
+Tree rings 'is both a method and a community.'
+
 ## Week 14 (10 April 2023)
 
 **Working on the outline, some notes here.**
