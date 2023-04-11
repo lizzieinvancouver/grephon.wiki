@@ -10,6 +10,31 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next time ...
 
+## Week 14 (10 April 2023)
+
+Review across literature -- ecosystem fluxes, then (recent tree rings) tree rings and season length, now a debate about why not growing and more focus on resource limitation (not constraints). 
+
+If they're not growing, why not?
+	- developmental constraints: Zohner, Soolankany
+	- resource limitation
+
+Across species and across latitude ... 
+	- Explain multiple patterns 
+
+More experiments on adult trees says Alana (saplings are different). 
+
+Set up outline with big questions within it that we need to answer. 
+
+3 common approaches: What can we get out of each one and what is the most critical piece each one needs to add? 
+	- experiments
+	- tree rings 
+	- permanent plots
+
+They may not be growing but we don't know why; and here's what we can do to find out why
+
+We need to elevate everybody by gently pushing everyone together. 
+
+
 DUE **6 April** (Thursday): What is the most critical experiment (or observational) study (or a SMALL set of them) to answer how growing season length relates to growth (through a climate change lens)?
 
 [Put your answers here](https://github.com/lizzieinvancouver/grephon/wiki/Answer-to-spring-2023-assignments) or email to Lizzie to do so. 
