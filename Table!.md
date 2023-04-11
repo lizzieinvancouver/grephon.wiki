@@ -1,7 +1,8 @@
 ## Here is the link to the google sheets table
-[Here](https://docs.google.com/spreadsheets/d/15HBDpfOHchhqT_e4riMt1pugFAPiqBhFG0KzkvJ8Ubs/edit#gid=0)
+[Here](https://docs.google.com/spreadsheets/d/15HBDpfOHchhqT_e4riMt1pugFAPiqBhFG0KzkvJ8Ubs/edit#gid=0) -- enter your data here
 
 ## Papers to put in the table...
+Sign up for papers to READ and enter into the table. You can find the papers [here](https://github.com/lizzieinvancouver/grephon/tree/main/articles).
 1. Buermann_etal_2018
 2. Camarero_etal_2022
 3. deSauvage_etal_2022
