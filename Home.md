@@ -10,9 +10,17 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next time ...
 
+## Week 14 Day 3 (12 April 2023)
+
+* Regroup on what major themes we hope for the paper; other take home messages and critical reminders for us 
+* Marching orders for finishing the table
+* Including ... we meet again and what must be done?
+
 ## Week 14 Day 2 (11 April 2023)
 
 Tree rings 'is both a method and a community.'
+
+We worked on the table! And made a diagram for how these things relate. We made this diagram because we got lost in what some papers were doing. 
 
 ## Week 14 Day 1 (10 April 2023)
 
