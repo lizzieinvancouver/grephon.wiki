@@ -6,10 +6,10 @@
 2. Camarero_etal_2022
 3. deSauvage_etal_2022
 4. Dow_etal_2022 (Lizzie)
-5. Etzold_etal_2021
+5. Etzold_etal_2021 (Lizzie)
 6. Gao_etal_2022 (Ruben)
 7. McKown_etal_2016
-8. Silvestro_etal_2023
+8. Silvestro_etal_2023 (maybe Lizzie)
 9. Soolananayakanahally_etal_2013 (Alana)
 10. Moser_etal_2009 (Ruben)
 11. Vitasse_etal_2009 (Janneke)
