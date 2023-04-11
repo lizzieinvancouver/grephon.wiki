@@ -5,14 +5,14 @@
 1. Buermann_etal_2018
 2. Camarero_etal_2022
 3. deSauvage_etal_2022
-4. Dow_etal_2022
+4. Dow_etal_2022 (Lizzie)
 5. Etzold_etal_2021
-6. Gao_etal_2022
+6. Gao_etal_2022 (Ruben)
 7. McKown_etal_2016
 8. Silvestro_etal_2023
-9. Soolananayakanahally_etal_2013
-10. Moser_etal_2009
-11. Vitasse_etal_2009
-12. ZaniZohner_etal_2020
-13. Zhang_etal_2021droughtphenology
-14. Zohner_etal_preprint
+9. Soolananayakanahally_etal_2013 (Alana)
+10. Moser_etal_2009 (Ruben)
+11. Vitasse_etal_2009 (Janneke)
+12. ZaniZohner_etal_2020 
+13. Zhang_etal_2021droughtphenology (Alana)
+14. Zohner_etal_preprint (Janneke)
