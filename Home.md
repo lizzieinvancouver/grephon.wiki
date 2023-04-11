@@ -12,6 +12,8 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Week 14 (10 April 2023)
 
+**Working on the outline, some notes here.**
+
 Review across literature -- ecosystem fluxes, then (recent tree rings) tree rings and season length, now a debate about why not growing and more focus on resource limitation (not constraints). 
 
 If they're not growing, why not?
