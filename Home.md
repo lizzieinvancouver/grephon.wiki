@@ -6,6 +6,8 @@ We're reading about tree phenology and growth relationships this fall. Yay!
         Apr 10, 2023 16:30/10:30/7:30 * plus April 11
         Apr 24, 2023 16:30/10:30/7:30
 
+May: Bring your top five papers found based on citations within paper and who has cited paper since then (you can do this easily in ISI Web of Science)
+
 **Scheduling update!** 10-11 April will be two days to work on the outline. 
 
 ## Next time ...
