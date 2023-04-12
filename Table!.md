@@ -1,6 +1,10 @@
 ## Here is the link to the google sheets table
 [Here](https://docs.google.com/spreadsheets/d/15HBDpfOHchhqT_e4riMt1pugFAPiqBhFG0KzkvJ8Ubs/edit#gid=0) -- enter your data here
 
+## What to do ... 
+
+Pick and enter 3 papers by 24 April 2023. Please check the citations within and what cited your paper since (on ISI for example) then bring 0-5 papers from these searches you think we might also want to add (and by 0 to 5 I mean, you can bring zero if you did not find any new critical ones, but if you find a lot of good ones, then order them with your top 5 up front). 
+
 ## Papers to put in the table...
 Sign up for papers to READ and enter into the table. You can find the papers [here](https://github.com/lizzieinvancouver/grephon/tree/main/articles).
 1. Buermann_etal_2018
