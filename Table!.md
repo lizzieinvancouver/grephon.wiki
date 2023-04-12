@@ -26,7 +26,7 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 13. Zhang_etal_2021droughtphenology (Alana)
 14. Zohner_etal_preprint (Janneke)
 15. Francon_etal_2020: Assessing the effects of earlier snow melt-out on alpine shrub growth: The T sooner the better?
-16. Eckes‐Shephard_etal_2020: Direct response of tree growth to soil water and its implications for terrestrial carbon cycle modelling (Alana?)
+16. Eckes‐Shephard_etal_2020: Direct response of tree growth to soil water and its implications for terrestrial carbon cycle modelling 
 17. Stridbeck_etal_2022: Partly decoupled tree-ring width and leaf phenology response to 20th century temperature change in Sweden
 18. Sebastian-Alconza_etal_2020: Xylem Anomalies as Indicators of Maladaptation to Climate in Forest Trees: Implications for Assisted Migration (cored a common garden)
 19. Brand_etal_2022: Contrasting growth trends in Nothofagus pumilio upper-elevation forests induced by climate warming in the Southern Andes (they really infer GSL from elevation)
