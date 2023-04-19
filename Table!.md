@@ -28,7 +28,7 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 15. Francon_etal_2020
 16. Eckes‐Shephard_etal_2020
 17. Stridbeck_etal_2022
-18. Sebastian-Alconza_etal_2020
+18. Sebastian-Alconza_etal_2020 (Ruben)
 19. Brand_etal_2022 (Alana)
 20. Zhu_etal_2021
 21. Finzi_etal_2020 (Janneke)
