@@ -13,11 +13,11 @@ Please check the citations within and what cited your paper since (on ISI for ex
 Sign up for papers to READ and enter into the table. You can find the papers [here](https://github.com/lizzieinvancouver/grephon/tree/main/articles).
 1. Buermann_etal_2018 (Ailene)
 2. Camarero_etal_2022 (Ailene)
-3. deSauvage_etal_2022
+3. deSauvage_etal_2022 (Cat)
 4. Dow_etal_2022 (Lizzie)
 5. Etzold_etal_2021 (Lizzie)
 6. Gao_etal_2022 (Ruben)
-7. McKown_etal_2016
+7. McKown_etal_2016 (Cat)
 8. Silvestro_etal_2023 (Lizzie)
 9. Soolananayakanahally_etal_2013 (Alana)
 10. Moser_etal_2009 (Ruben)
