@@ -22,16 +22,16 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 9. Soolananayakanahally_etal_2013 (Alana)
 10. Moser_etal_2009 (Ruben)
 11. Vitasse_etal_2009 (Janneke)
-12. ZaniZohner_etal_2020 
+12. ZaniZohner_etal_2020 (Ailene)
 13. Zhang_etal_2021droughtphenology (Alana)
 14. Zohner_etal_preprint (Janneke)
 15. Francon_etal_2020 (Kavya)
 16. Eckes‐Shephard_etal_2020 (Kavya)
-17. Stridbeck_etal_2022
+17. Stridbeck_etal_2022 (Ailene)
 18. Sebastian-Alconza_etal_2020 (Ruben)
 19. Brand_etal_2022 (Alana)
 20. Zhu_etal_2021 (Fredi)
 21. Finzi_etal_2020 (Janneke)
-22. Chen_etal_2000
+22. Chen_etal_2000 (Ailene)
 23. Bruening_etal_2017
 24. Ren_etal_2019 (Fredi)
