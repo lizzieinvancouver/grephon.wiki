@@ -21,6 +21,7 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 - Generally people found the data entry feasible, but multiple people wanted someone else to check their papers (totally de novo, NOT looking at previous entries for that paper).
 - We want to make sure we can see what types of studies are looking at these questions and how consistent they are in what they measure (and find).
 - We debated what are good metrics of growth (biomass, radial growth ... and there was a debate about height) but we don't need to decide what is good yet -- we have that data entered. 
+- We talked about sink limitation a good bit and whether it counts as endogenous constraint. 
 
 Things we decided to change in the table:
 - We have a firmer definition of GSL in the 'evidence for GSL x growth' questions. It needs to be start to end of vegetative or wood growth. However, Rubén and Alana made a case for studies that define suitable growth periods based on some conditions. So we added a column to differentiate studies that do that. 
