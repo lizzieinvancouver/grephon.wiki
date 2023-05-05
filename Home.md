@@ -3,18 +3,53 @@ Welcome to the grephon wiki!
 We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Upcoming meetings ...
-        Apr 24, 2023 16:30/10:30/7:30
+        May 15, 2023 16:30/10:30/7:30
+        May 22, 2023 16:30/10:30/7:30
+        May 29, 2023 16:30/10:30/7:30
 
-**April 24** You need to bring your completed 3 papers. They go [in this table](https://github.com/lizzieinvancouver/grephon/wiki/Table!). See notes there too for more details.
-
-May: Bring your top five papers found based on citations within paper and who has cited paper since then (you can do this easily in ISI Web of Science)
-
+## Upcoming deadlines ...
+        12 May (Friday) you need to re-enter and re-send your table to Lizzie. 
+        15 May at 12pm Zurich (Monday -- PDT need to send SUNDAY): Two things
+	    1) send me up to 5 papers from searching citations within your paper and citations of your paper that either are good for entering in the table or important of our review paper. Please note which are for data entry. Data entry papers must somehow indicate within title or abstract that they attempt to measure or relate directly to GSL x growth. 
+	   2) Send me a PDF slide or two of things you think may belong in our review paper. Ideally these are emergent thoughts from your paper reviews (as in, 'I read this paper and it found GSL x growth and is really important because ...' or 'after reading these papers, I am wondering about ...'). This could be text to go in the paper (yay!), figures etc.. You will have no more than 5 minutes to present your slides.
 
 ## Next time ... 
 
+## Week 16 (5 May 2023)
+
+
+- Generally people found the data entry feasible, but multiple people wanted someone else to check their papers (totally de novo, NOT looking at previous entries for that paper).
+- We want to make sure we can see what types of studies are looking at these questions and how consistent they are in what they measure (and find).
+- We debated what are good metrics of growth (biomass, radial growth ... and there was a debate about height) but we don't need to decide what is good yet -- we have that data entered. 
+
+Things we decided to change in the table:
+- We have a firmer definition of GSL in the 'evidence for GSL x growth' questions. It needs to be start to end of vegetative or wood growth. However, Rubén and Alana made a case for studies that define suitable growth periods based on some conditions. So we added a column to differentiate studies that do that. 
+- We want fewer 'not sure' answers. Please TRY HARDER to not put 'not sure.' Really, don't enter it. But if you must, then you now must explain it every time you use it.
+- We added a category for a few entries. You can free-form enter more if you want.
+- If your growth metric is photosynthesis, please explain exactly what metric of photosynthesis. 
+- We also want you to flag if you think your paper definitely needs to be entered by someone else. 
+- Finally, if you see problems with your paper, please note them in the new column.
+
+What next? 
+
+By 12 May (Friday) you need to re-enter and re-send your table to Lizzie. 
+
+By 15 May at 12pm Zurich (Monday): 
+	1) send me up to 5 papers from searching citations within your paper and citations of your paper that either are good for entering in the table or important of our review paper. Please note which are for data entry. Data entry papers must somehow indicate within title or abstract that they attempt to measure or relate directly to GSL x growth. 
+	2) Send me a PDF slide or two of things you think may belong in our review paper. Ideally these are emergent thoughts from your paper reviews (as in, 'I read this paper and it found GSL x growth and is really important because ...' or 'after reading these papers, I am wondering about ...'). This could be text to go in the paper (yay!), figures etc.. You will have no more than 5 minutes to present your slides.
+
+15 May at 4:30/10:30/7:30 -- next meeting!
+
+19 May: More data entry likely due. 
+
+22 May at 4:30/10:30/7:30 -- another meeting!
+
+29 May at 4:30/10:30/7:30 -- another meeting!
+
+
 ## Week 15 (24 April 2023)
 
-We talked about how data entry went ...
+You needed to bring your completed 3 papers. They go [in this table](https://github.com/lizzieinvancouver/grephon/wiki/Table!). See notes there too for more details. We talked about how data entry went ...
 
 How did entry go?
 	- How to define growing season length -- need more details: 
