@@ -12,6 +12,30 @@ May: Bring your top five papers found based on citations within paper and who ha
 
 ## Next time ... 
 
+## Week 15 (24 April 2023)
+
+We talked about how data entry went ...
+
+How did entry go?
+	- How to define growing season length -- need more details: 
+	- Add 'other' to end of every column?
+	- Sampling frequency of measurements for phenology
+	- Sampling frequency of measurements for growth
+- How many rows per study? 
+	- One per [measurement type category x finding]
+	
+- What to do when they said found evidence for length x growth but you don't see the statistics?
+	- is there a statistic for GSL x growth (ideally table/figure; if not pg number)
+	- what evidence do they have for GSL x growth?
+	- do they find evidence? 
+
+- List of things that do NOT count as start of growth etc.
+- If any case is yes, then say yes (example: across species, they find one species; or multiple biomes and they find it in one biome)
+
+- USE THESE TERMS if they fit...
+- Os there an analysis they wish they did?
+
+- A lot of potential! 
 
 ## Week 14 Day 3 (12 April 2023)
 
