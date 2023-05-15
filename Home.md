@@ -15,9 +15,12 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Next time ... 
 
+## Week 17 (15 May 2023)
+
+- People need to update their tables, and send me their data entry papers soon. When? 
+- Review what folks sent/have for notes 
+
 ## Week 16 (5 May 2023)
-
-
 - Generally people found the data entry feasible, but multiple people wanted someone else to check their papers (totally de novo, NOT looking at previous entries for that paper).
 - We want to make sure we can see what types of studies are looking at these questions and how consistent they are in what they measure (and find).
 - We debated what are good metrics of growth (biomass, radial growth ... and there was a debate about height) but we don't need to decide what is good yet -- we have that data entered. 
