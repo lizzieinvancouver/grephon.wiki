@@ -43,7 +43,7 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 4. Keenan_etal_2014
 5. Oddi_etal_2022
 6. Wheeler_etal_2016 (shrubs)
-7. Drew_etal_2018
+7. Drew_&_Downes_2018
 8. Michelot_etal_2012
 
 **From Cat:** McKown et al. just cited papers we've already included in data entry (primarily Soolananayakanahally). As for the deSauvage paper, I have a couple of recommendations for data entry (see 1-3). 1-2 did not find any strong evidence for a relationship between longer growing seasons and more growth in Fagus sylvatica, the last one (3) claims to have though in two oak species and European beech. Not sure what the methods are for all of them though.
