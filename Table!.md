@@ -37,16 +37,23 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 24. Ren_etal_2019 (Fredi)
 
 ## More proposed papers for table
-1. Kolar_etal_2016
+1. Kolar_etal_2016 (ditto for Lizzie!)
 2. Cufar_etal_2015
 3. Delpierre_etal_2017
 4. Keenan_etal_2014
 5. Oddi_etal_2022
 6. Wheeler_etal_2016 (shrubs)
+7. Drew_etal_2018
+8. Michelot_etal_2012
 
 **From Cat:** McKown et al. just cited papers we've already included in data entry (primarily Soolananayakanahally). As for the deSauvage paper, I have a couple of recommendations for data entry (see 1-3). 1-2 did not find any strong evidence for a relationship between longer growing seasons and more growth in Fagus sylvatica, the last one (3) claims to have though in two oak species and European beech. Not sure what the methods are for all of them though.
 
 ## More proposed papers (not for table) 
 1. Chen, Y., Eckes-Shephard, A., Rademacher, T., Fonti, P., LeMoine, J., Yu, K., ... & Friend, A. (2023). Divergent responses of photosynthesis and wood growth to climatic drivers. [preprint](https://europepmc.org/article/ppr/ppr595926)
+2. Devine, W.D. & Harrington, C.A. (2009) Relationships among foliar phenology, radial growth rate, and xylem density in a young Douglas-Fir plantation. Wood and Fiber Science, 41, 300–312. ([paper here](https://wfs.swst.org/index.php/wfs/article/view/63)) Lots of cool xylo stuff I think, including "Diameter growth rate of second-flushing trees was significantly greater in July compared with trees with no second flush, but we detected no relationships between second-flushing and xylem density patterns or false rings."
+3. Lupi, C., Morin, H., Deslauriers, A. & Rossi, S. (2010) Xylem phe- nology and wood production: resolving the chicken-or-egg di- lemma. Plant, Cell and Environment, 33, 1721–1730. ([paper here](https://onlinelibrary.wiley.com/doi/10.1111/j.1365-3040.2010.02176.x))
+4. Pan, Y., Birdsey, R.A., Fang, J., Houghton, R., Kauppi, P.E., Kurz, W.A. et al. (2011) A large and persistent carbon sink in the world’s forests. Science, 333(6045), 988–993. (added to articles folder)
+5. Skomarkova, M.V., Vaganov, E.A., Mund, M., Knohl, A., Linke, P., Boerner, A. et al. (2006) Inter-annual and seasonal variability of radial growth, wood density and carbon isotope ratios in tree rings of beech (Fagus sylvatica) growing in Germany and Italy. Trees, 20, 571–586. ([paper here](https://link.springer.com/article/10.1007/s00468-006-0072-4)) Cool isotope stuff and says "The climate signal, however, is over-ridden by effects of stand density and crown structure (e.g., by forest management)."
+
 
 I am not proposing it, but Etzold et al. 2021 cites Miller-Rushing_&_Forrest_2010 (an intro to a Proc B special issue) an alarming amount; suggests that's most of what they have read for leaf phenology ... 
