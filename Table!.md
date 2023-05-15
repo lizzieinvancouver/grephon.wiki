@@ -48,3 +48,5 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 
 ## More proposed papers (not for table) 
 1. Chen, Y., Eckes-Shephard, A., Rademacher, T., Fonti, P., LeMoine, J., Yu, K., ... & Friend, A. (2023). Divergent responses of photosynthesis and wood growth to climatic drivers. [preprint](https://europepmc.org/article/ppr/ppr595926)
+
+I am not proposing it, but Etzold et al. 2021 cites Miller-Rushing_&_Forrest_2010 (an intro to a Proc B special issue) an alarming amount; suggests that's most of what they have read for leaf phenology ... 
