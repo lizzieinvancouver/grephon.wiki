@@ -19,6 +19,7 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 - People need to update their tables, and send me their data entry papers soon. When? 
 - Review what folks sent/have for notes 
+- Review new papers (are we okay with shrubs?)
 
 ## Week 16 (5 May 2023)
 - Generally people found the data entry feasible, but multiple people wanted someone else to check their papers (totally de novo, NOT looking at previous entries for that paper).
