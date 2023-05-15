@@ -36,10 +36,15 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 23. Bruening_etal_2017
 24. Ren_etal_2019 (Fredi)
 
-## More proposed papers and notes
+## More proposed papers for table
 1. Kolar_etal_2016
 2. Cufar_etal_2015
 3. Delpierre_etal_2017
+4. Keenan_etal_2014
+5. Oddi_etal_2022
+6. Wheeler_etal_2016 (shrubs)
 
 From Cat. McKown just cited papers we've already included in data entry (primarily Soolananayakanahally). As for the deSauvage paper, I have a couple of recommendations for data entry (see 1-3). 1-2 did not find any strong evidence for a relationship between longer growing seasons and more growth in Fagus sylvatica, the last one (3) claims to have though in two oak species and European beech. Not sure what the methods are for all of them though.
 
+## More proposed papers (not for table) 
+1. Chen, Y., Eckes-Shephard, A., Rademacher, T., Fonti, P., LeMoine, J., Yu, K., ... & Friend, A. (2023). Divergent responses of photosynthesis and wood growth to climatic drivers. [preprint](https://europepmc.org/article/ppr/ppr595926)
