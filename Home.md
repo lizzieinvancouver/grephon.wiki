@@ -17,9 +17,13 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Week 17 (15 May 2023)
 
-- People need to update their tables, and send me their data entry papers soon. When? 
-- Review what folks sent/have for notes 
-- Review new papers (are we okay with shrubs?)
+- We reviewed people's notes; here are [the slides](https://github.com/lizzieinvancouver/grephon/blob/main/notes/presentations/for15May2023/_grephon15May2023.pdf) and a quick overview by me:
+    - Shifting limiting factors on growth with climate change (e.g., used to be cold, now maybe more drought; Alana has a paper)
+    - Key events such as false springs, herbivory may be critical to predicting why GSL x growth does not happen
+    - SOS is covered more than length a lot ... speaking of which many papers seem to have length but don't always regress GSL x growth and maybe the end of season really matters (Bauermann 2018 paper and others)
+    - Are we measuring growth in the wrong way? Growth efficiency (Alana says) would be good.
+    - What is the individual level variation in growth or phenology? Does individual level data matter and thus NDVI etc is less useful
+    - We need null models!
 
 ## Week 16 (5 May 2023)
 - Generally people found the data entry feasible, but multiple people wanted someone else to check their papers (totally de novo, NOT looking at previous entries for that paper).
