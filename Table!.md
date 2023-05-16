@@ -20,7 +20,7 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 7. McKown_etal_2016 (Alana)
 8. Silvestro_etal_2023 (Kavya)
 9. Soolananayakanahally_etal_2013 (Cat)
-10. Moser_etal_2009 (Fredi)
+10. Moser_etal_2009 
 11. Vitasse_etal_2009 (Ailene)
 12. ZaniZohner_etal_2020 (Janneke)
 13. Zhang_etal_2021droughtphenology 
@@ -28,7 +28,7 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 15. Francon_etal_2020 (Lizzie)
 16. Eckes‐Shephard_etal_2020 (Lizzie)
 17. Stridbeck_etal_2022 (Janneke)
-18. Sebastian-Alconza_etal_2020 (Fredi)
+18. Sebastian-Alconza_etal_2020 
 19. Brand_etal_2022 
 20. Zhu_etal_2021 (Ruben)
 21. Finzi_etal_2020 (Ailene)
