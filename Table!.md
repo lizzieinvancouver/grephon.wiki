@@ -39,7 +39,7 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 ## More proposed papers for table
 1. Kolar_etal_2016 (Cat)
 2. Cufar_etal_2015 (Kavya)
-3. Delpierre_etal_2017 (Ruben)
+3. Delpierre_etal_2017 (Cat)
 4. Keenan_etal_2014 (Alana)
 5. Oddi_etal_2022 (Fredi)
 6. Wheeler_etal_2016 (Kavya)
