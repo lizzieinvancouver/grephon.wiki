@@ -11,7 +11,7 @@ Please check the citations within and what cited your paper since (on ISI for ex
 
 ## Papers to put in the table...
 Sign up for papers to READ and enter into the table. You can find the papers [here](https://github.com/lizzieinvancouver/grephon/tree/main/articles).
-1. Buermann_etal_2018 (Lizzie)
+1. Buermann_etal_2018 
 2. Camarero_etal_2022 (Ruben)
 3. deSauvage_etal_2022 (Alana)
 4. Dow_etal_2022 (Kavya)
@@ -23,13 +23,13 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 10. Moser_etal_2009 (Fredi)
 11. Vitasse_etal_2009 (Ailene)
 12. ZaniZohner_etal_2020 (Janneke)
-13. Zhang_etal_2021droughtphenology (Cat)
+13. Zhang_etal_2021droughtphenology 
 14. Zohner_etal_preprint (Ailene)
 15. Francon_etal_2020 (Lizzie)
 16. Eckes‐Shephard_etal_2020 (Lizzie)
 17. Stridbeck_etal_2022 (Janneke)
 18. Sebastian-Alconza_etal_2020 (Fredi)
-19. Brand_etal_2022 (Cat)
+19. Brand_etal_2022 
 20. Zhu_etal_2021 (Ruben)
 21. Finzi_etal_2020 (Ailene)
 22. Chen_etal_2000 (Janneke)
