@@ -11,40 +11,43 @@ Please check the citations within and what cited your paper since (on ISI for ex
 
 ## Papers to put in the table...
 Sign up for papers to READ and enter into the table. You can find the papers [here](https://github.com/lizzieinvancouver/grephon/tree/main/articles).
-1. Buermann_etal_2018 (Kavya)
-2. Camarero_etal_2022 (Fredi)
-3. deSauvage_etal_2022 (Cat)
-4. Dow_etal_2022 (Lizzie)
-5. Etzold_etal_2021 (Lizzie)
-6. Gao_etal_2022 (Ruben)
-7. McKown_etal_2016 (Cat)
-8. Silvestro_etal_2023 (Lizzie)
-9. Soolananayakanahally_etal_2013 (Alana)
-10. Moser_etal_2009 (Ruben)
-11. Vitasse_etal_2009 (Janneke)
-12. ZaniZohner_etal_2020 (Ailene)
-13. Zhang_etal_2021droughtphenology (Alana)
-14. Zohner_etal_preprint (Janneke)
-15. Francon_etal_2020 (Kavya)
-16. Eckes‐Shephard_etal_2020 (Kavya)
-17. Stridbeck_etal_2022 (Ailene)
-18. Sebastian-Alconza_etal_2020 (Ruben)
-19. Brand_etal_2022 (Alana)
-20. Zhu_etal_2021 (Fredi)
-21. Finzi_etal_2020 (Janneke)
-22. Chen_etal_2000 (Ailene)
-23. Bruening_etal_2017
-24. Ren_etal_2019 (Fredi)
+1. Buermann_etal_2018 (Lizzie)
+2. Camarero_etal_2022 (Ruben)
+3. deSauvage_etal_2022 (Alana)
+4. Dow_etal_2022 (Kavya)
+5. Etzold_etal_2021 (Kavya)
+6. Gao_etal_2022 (Fredi)
+7. McKown_etal_2016 (Alana)
+8. Silvestro_etal_2023 (Kavya)
+9. Soolananayakanahally_etal_2013 (Cat)
+10. Moser_etal_2009 (Fredi)
+11. Vitasse_etal_2009 (Ailene)
+12. ZaniZohner_etal_2020 (Janneke)
+13. Zhang_etal_2021droughtphenology (Cat)
+14. Zohner_etal_preprint (Ailene)
+15. Francon_etal_2020 (Lizzie)
+16. Eckes‐Shephard_etal_2020 (Lizzie)
+17. Stridbeck_etal_2022 (Janneke)
+18. Sebastian-Alconza_etal_2020 (Fredi)
+19. Brand_etal_2022 (Cat)
+20. Zhu_etal_2021 (Ruben)
+21. Finzi_etal_2020 (Ailene)
+22. Chen_etal_2000 (Janneke)
+23. Bruening_etal_2017 (Lizzie)
+24. Ren_etal_2019 (Ruben)
 
 ## More proposed papers for table
-1. Kolar_etal_2016 (ditto for Lizzie!)
-2. Cufar_etal_2015
-3. Delpierre_etal_2017
-4. Keenan_etal_2014
-5. Oddi_etal_2022
-6. Wheeler_etal_2016 (shrubs)
-7. Drew_&_Downes_2018
-8. Michelot_etal_2012
+1. Kolar_etal_2016 (Cat)
+2. Cufar_etal_2015 (Kavya)
+3. Delpierre_etal_2017 (Ruben)
+4. Keenan_etal_2014 (Alana)
+5. Oddi_etal_2022 (Fredi)
+6. Wheeler_etal_2016 (Kavya)
+7. Drew_&_Downes_2018 (Alana)
+8. Michelot_etal_2012 (Lizzie)
+9. Zohner2020_Table (Ailene)
+10. Chen_etal_2008 (Ruben)
+11. Richardson_etal_2020 (Janneke)
 
 **From Cat:** McKown et al. just cited papers we've already included in data entry (primarily Soolananayakanahally). As for the deSauvage paper, I have a couple of recommendations for data entry (see 1-3). 1-2 did not find any strong evidence for a relationship between longer growing seasons and more growth in Fagus sylvatica, the last one (3) claims to have though in two oak species and European beech. Not sure what the methods are for all of them though.
 
@@ -56,6 +59,11 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 5. Skomarkova, M.V., Vaganov, E.A., Mund, M., Knohl, A., Linke, P., Boerner, A. et al. (2006) Inter-annual and seasonal variability of radial growth, wood density and carbon isotope ratios in tree rings of beech (Fagus sylvatica) growing in Germany and Italy. Trees, 20, 571–586. ([paper here](https://link.springer.com/article/10.1007/s00468-006-0072-4)) Cool isotope stuff and says "The climate signal, however, is over-ridden by effects of stand density and crown structure (e.g., by forest management)."
 6. Bonato Asato, A. E., Wirth, C., Eisenhauer, N., & Hines, J. (2023). On the phenology of soil organisms: Current knowledge and future steps. Ecology and Evolution, 13, e10022. [(paper here)](https://onlinelibrary.wiley.com/doi/10.1002/ece3.10022) ... which is not relevant for the table but I think it is a great example to use as guideline since they do nearly the same as we want to do but focusing on above-below ground phenological mismatches. I find their structuring and way of discussing really well thought out and potentially useful to inspire our own (also the variables they took for their literature review table may be useful).
 7. A longer wood growing season does not lead to higher carbon sequestration ([paper here](https://nph.onlinelibrary.wiley.com/doi/full/10.1111/nph.18415))
+8. What drives forest carbon storage? The ramifications of source–sink decoupling (in articles folder) -- good overview by the lead Dow et al. author
+9. Impact of microclimatic conditions and resource availability on spring and autumn phenology of temperate tree seedlings (Vitasse, in articles folder with notes)
+10. Photoperiodic regulation of the seasonal pattern of photosynthetic capacity and the implications for carbon cycling (from the amazing Bauerle lab! In articles folder with notes)
+11. On the ‘Divergence Problem’ in Northern Forests: A review of the tree-ring evidence and possible causes ([paper here](https://www.sciencedirect.com/science/article/pii/S0921818107000495?via%3Dihub))
+12. Plant phenology and global climate change: Current progresses and challenges ([link here](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.14619))
 
 
 I am not proposing it, but Etzold et al. 2021 cites Miller-Rushing_&_Forrest_2010 (an intro to a Proc B special issue) an alarming amount; suggests that's most of what they have read for leaf phenology ... 
