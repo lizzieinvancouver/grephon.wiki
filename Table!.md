@@ -3,7 +3,7 @@
 
 ## What to do ... 
 
-Pick and enter 3 papers by 24 April 2023. 
+Enter your assigned papers (look across the two lists).
 
 Review the metadata tab closely on how to enter your papers. If you have issues/questions, you can bring them to the 24 April meeting (if you cannot make the meeting you can find another time to connect with Lizzie). 
 
