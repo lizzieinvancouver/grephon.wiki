@@ -3,9 +3,9 @@ Welcome to the grephon wiki!
 We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Upcoming meetings ...
-        May 15, 2023 16:30/10:30/7:30
         May 22, 2023 16:30/10:30/7:30
         May 29, 2023 16:30/10:30/7:30
+        June Mondays also ...
 
 ## Upcoming deadlines ...
         12 May (Friday) you need to re-enter and re-send your table to Lizzie. 
