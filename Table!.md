@@ -66,4 +66,4 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 12. Plant phenology and global climate change: Current progresses and challenges ([link here](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.14619))
 
 
-I am not proposing it, but Etzold et al. 2021 cites Miller-Rushing_&_Forrest_2010 (an intro to a Proc B special issue) an alarming amount; suggests that's most of what they have read for leaf phenology ... 
+I am not proposing it, but Etzold et al. 2021 cites Miller-Rushing_&_Forrest_2010 (an intro to a Proc B special issue) an alarming amount; suggests that's most of what they have read for leaf phenology ... Also not proposing Cufar, K., P. Prislan and J. Gricar. 2008. Cambial activity and wood formation in beech (Fagus sylvatica) during the 2006 growth sea- son. Wood Res. 53:1–12 because it appears subsumed in later Cufar paper we are reading. 
