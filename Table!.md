@@ -36,19 +36,20 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 23. Bruening_etal_2017 (Lizzie)
 24. Ren_etal_2019 (Ruben)
 
-## More proposed papers for table
-1. Kolar_etal_2016 (Cat)
-2. Cufar_etal_2015 (Kavya)
-3. Delpierre_etal_2017 (Cat)
-4. Keenan_etal_2014 (Alana)
-5. Oddi_etal_2022 (Fredi)
-6. Wheeler_etal_2016 (Kavya)
-7. Drew_&_Downes_2018 (Alana)
-8. Michelot_etal_2012 (Lizzie)
-9. Zohner2020_Table (Ailene)
-10. Chen_etal_2008 (Ruben)
-11. Richardson_etal_2020 (Janneke)
-12. Cuny_etal_2012
+## More proposed papers for table (Updated 22 May 2023)
+1. Kolar_etal_2016 (Alana?)
+2. Cufar_etal_2015 (Lizzie)
+3. Delpierre_etal_2017 (Alana?)
+4. Keenan_etal_2014 (Cat)
+5. Oddi_etal_2022 (Ruben)
+6. Wheeler_etal_2016 (Lizzie)
+7. Drew_&_Downes_2018 
+8. Michelot_etal_2012 (Kavya)
+9. Zohner2020_Table (Janneke)
+10. Chen_etal_2008 (Fredi)
+11. Richardson_etal_2020 (Ailene)
+12. Cuny_etal_2012 (Ruben)
+
 
 **From Cat:** McKown et al. just cited papers we've already included in data entry (primarily Soolananayakanahally). As for the deSauvage paper, I have a couple of recommendations for data entry (see 1-3). 1-2 did not find any strong evidence for a relationship between longer growing seasons and more growth in Fagus sylvatica, the last one (3) claims to have though in two oak species and European beech. Not sure what the methods are for all of them though.
 
