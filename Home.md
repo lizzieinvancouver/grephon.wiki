@@ -3,15 +3,11 @@ Welcome to the grephon wiki!
 We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Upcoming meetings ...
-        May 22, 2023 16:30/10:30/7:30
         May 29, 2023 16:30/10:30/7:30
         June Mondays also ...
 
 ## Upcoming deadlines ...
-        12 May (Friday) you need to re-enter and re-send your table to Lizzie. 
-        15 May at 12pm Zurich (Monday -- PDT need to send SUNDAY): Two things
-	      1) send me up to 5 papers from searching citations within your paper and citations of your paper that either are good for entering in the table or important of our review paper. Please note which are for data entry. Data entry papers must somehow indicate within title or abstract that they attempt to measure or relate directly to GSL x growth. 
-	      2) Send me a PDF slide or two of things you think may belong in our review paper. Ideally these are emergent thoughts from your paper reviews (as in, 'I read this paper and it found GSL x growth and is really important because ...' or 'after reading these papers, I am wondering about ...'). This could be text to go in the paper (yay!), figures etc.. You will have no more than 5 minutes to present your slides.
+
 
 ## Next time ... 
 
@@ -24,6 +20,10 @@ We're reading about tree phenology and growth relationships this fall. Yay!
     - Are we measuring growth in the wrong way? Growth efficiency (Alana says) would be good.
     - What is the individual level variation in growth or phenology? Does individual level data matter and thus NDVI etc is less useful
     - We need null models!
+
+        15 May at 12pm Zurich (Monday -- PDT need to send SUNDAY): Two things
+	      1) send me up to 5 papers from searching citations within your paper and citations of your paper that either are good for entering in the table or important of our review paper. Please note which are for data entry. Data entry papers must somehow indicate within title or abstract that they attempt to measure or relate directly to GSL x growth. 
+	      2) Send me a PDF slide or two of things you think may belong in our review paper. Ideally these are emergent thoughts from your paper reviews (as in, 'I read this paper and it found GSL x growth and is really important because ...' or 'after reading these papers, I am wondering about ...'). This could be text to go in the paper (yay!), figures etc.. You will have no more than 5 minutes to present your slides.
 
 ## Week 16 (5 May 2023)
 - Generally people found the data entry feasible, but multiple people wanted someone else to check their papers (totally de novo, NOT looking at previous entries for that paper).
