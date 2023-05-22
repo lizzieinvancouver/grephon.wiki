@@ -1,6 +1,6 @@
 ## What to do ... 
 
-Enter your assigned papers (look across the two lists).
+Enter your assigned papers.
 
 Review the metadata tab closely on how to enter your papers. If you have issues/questions, you can bring them to the 24 April meeting (if you cannot make the meeting you can find another time to connect with Lizzie). 
 
