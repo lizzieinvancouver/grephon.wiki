@@ -48,6 +48,7 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 9. Zohner2020_Table (Ailene)
 10. Chen_etal_2008 (Ruben)
 11. Richardson_etal_2020 (Janneke)
+12. Cuny_etal_2012
 
 **From Cat:** McKown et al. just cited papers we've already included in data entry (primarily Soolananayakanahally). As for the deSauvage paper, I have a couple of recommendations for data entry (see 1-3). 1-2 did not find any strong evidence for a relationship between longer growing seasons and more growth in Fagus sylvatica, the last one (3) claims to have though in two oak species and European beech. Not sure what the methods are for all of them though.
 
@@ -64,6 +65,10 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 10. Photoperiodic regulation of the seasonal pattern of photosynthetic capacity and the implications for carbon cycling (from the amazing Bauerle lab! In articles folder with notes)
 11. On the ‘Divergence Problem’ in Northern Forests: A review of the tree-ring evidence and possible causes ([paper here](https://www.sciencedirect.com/science/article/pii/S0921818107000495?via%3Dihub))
 12. Plant phenology and global climate change: Current progresses and challenges ([link here](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.14619))
+13. Intra- and interannual variations of transpiration, leaf area index and radial growth of a sessile oak stand (Quercus petraea) -- just start of season, not end; plus there are a LOT of xylo papers. ([link here](https://www.afs-journal.org/articles/forest/abs/1996/02/AFS_0003-4312_1996_53_2-3_ART0032/AFS_0003-4312_1996_53_2-3_ART0032.html))
+14. Rathgeber 2011: Cambial activity related to tree size in a mature silver-fir plantation ([link here](https://academic.oup.com/aob/article/108/3/429/282451)) "It was estimated that about 75 % of tree-ring width variability was attributable to the rate of cell production and only 25 % to its duration."
+15. Sass-Klaassen, U., C.R. Sabajo and J. den Ouden. 2011. Vessel formation in relation to leaf phenology in pedunculate oak and European
+ash. Dendrochronologia 29:171–175. ([link here](https://www.sciencedirect.com/science/article/pii/S1125786511000038)) "These results indicate that timing and dynamics in vessel formation, as well as the relation between leaf phenology and vessel formation, can considerably differ between ring-porous species." ... Similar question/study: Suzuki, M., K. Yoda and H. Suzuki. 1996. Phenological comparison of the onset of vessel formation between ring-porous and diffuse- porous deciduous trees in a Japanese temperate forest. IAWA J. 17:431–444.
 
 
 I am not proposing it, but Etzold et al. 2021 cites Miller-Rushing_&_Forrest_2010 (an intro to a Proc B special issue) an alarming amount; suggests that's most of what they have read for leaf phenology ... Also not proposing Cufar, K., P. Prislan and J. Gricar. 2008. Cambial activity and wood formation in beech (Fagus sylvatica) during the 2006 growth sea- son. Wood Res. 53:1–12 because it appears subsumed in later Cufar paper we are reading. 
