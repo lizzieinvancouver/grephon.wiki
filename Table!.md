@@ -1,6 +1,3 @@
-## Here is the link to the google sheets table
-[Here](https://docs.google.com/spreadsheets/d/15HBDpfOHchhqT_e4riMt1pugFAPiqBhFG0KzkvJ8Ubs/edit#gid=0) -- enter your data here
-
 ## What to do ... 
 
 Enter your assigned papers (look across the two lists).
@@ -73,3 +70,8 @@ ash. Dendrochronologia 29:171–175. ([link here](https://www.sciencedirect.com/
 
 
 I am not proposing it, but Etzold et al. 2021 cites Miller-Rushing_&_Forrest_2010 (an intro to a Proc B special issue) an alarming amount; suggests that's most of what they have read for leaf phenology ... Also not proposing Cufar, K., P. Prislan and J. Gricar. 2008. Cambial activity and wood formation in beech (Fagus sylvatica) during the 2006 growth sea- son. Wood Res. 53:1–12 because it appears subsumed in later Cufar paper we are reading. 
+
+
+## Here is the OLD (defunct) link to the google sheets table
+[Here](https://docs.google.com/spreadsheets/d/15HBDpfOHchhqT_e4riMt1pugFAPiqBhFG0KzkvJ8Ubs/edit#gid=0) -- enter your data here
+
