@@ -43,7 +43,7 @@ Sign up for papers to READ and enter into the table. You can find the papers [he
 7. Drew_&_Downes_2018 
 8. Michelot_etal_2012 (Kavya)
 9. Zohner2020_Table (Janneke)
-10. Chen_etal_2008 (Fredi)
+10. Chen_etal_1998 (Fredi) -- previously mis-entered as Chen_etal_2008
 11. Richardson_etal_2020 (Ailene)
 12. Cuny_etal_2012 (Ruben)
 
