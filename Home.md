@@ -14,11 +14,13 @@ Friday June 2, see issue #7
 
 ## Next time ... 
 
+## Week 18 (22 May)
+
 Fredi: 
-	- there are growth limitations that are well know and 'easily determinable' -- drought limitations, temperature limitations (so this is not so interesting)
-	- drought and temperature limitations has little to do with our main questions
-	- separate out known constraints like this from extended season
-	- if longer season is not leading to more growth, really need to separate out external vs. endogenous; endogenous is more interesting (to Fredi)!
+- there are growth limitations that are well know and 'easily determinable' -- drought limitations, temperature limitations (so this is not so interesting)
+- drought and temperature limitations has little to do with our main questions
+- separate out known constraints like this from extended season
+- if longer season is not leading to more growth, really need to separate out external vs. endogenous; endogenous is more interesting (to Fredi)!
 
 Tree ring people:
 - Hypothesis that longer seasons do not lead to more growth because of external factors must mean that longer seasons always coincide with higher (bad) temperatures and increased drought.
@@ -26,13 +28,11 @@ Tree ring people:
 - Also scale issues: they have found GSL x growth at LAT/MAT/elevation and now looking within site
 
 Ruben: 
-	- Meta-analysis would be impossible because of terminology 
-	- Spatial and taxonomic discrepancy between different research groups
-	- Many tree ring studies focus on fall or spring correlations but not looking at GSL actually
-	- Are we being nit-picky? Do we need to separate GSL and temperature? 
+- Meta-analysis would be impossible because of terminology 
+- Spatial and taxonomic discrepancy between different research groups
+- Many tree ring studies focus on fall or spring correlations but not looking at GSL actually
+- Are we being nit-picky? Do we need to separate GSL and temperature? 
 
-
-## Week 18 (22 May)
 
 ## Week 17 (15 May 2023)
 
