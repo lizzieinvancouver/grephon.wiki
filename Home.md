@@ -3,13 +3,36 @@ Welcome to the grephon wiki!
 We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Upcoming meetings ...
-        May 29, 2023 16:30/10:30/7:30
-        June Mondays also ...
+        Week of 29 May -- FINISH your table
+        June Mondays also (after first week, TBA then) and probably July
+        Jun 12, 2023 04:30 PM
+        Jun 19, 2023 04:30 PM
+        Jun 26, 2023 04:30 PM
 
 ## Upcoming deadlines ...
-
+Friday June 2, see issue #7
 
 ## Next time ... 
+
+Fredi: 
+	- there are growth limitations that are well know and 'easily determinable' -- drought limitations, temperature limitations (so this is not so interesting)
+	- drought and temperature limitations has little to do with our main questions
+	- separate out known constraints like this from extended season
+	- if longer season is not leading to more growth, really need to separate out external vs. endogenous; endogenous is more interesting (to Fredi)!
+
+Tree ring people:
+- Hypothesis that longer seasons do not lead to more growth because of external factors must mean that longer seasons always coincide with higher (bad) temperatures and increased drought.
+- No evidence they think of endogenous dynamics (local adaptation etc.)
+- Also scale issues: they have found GSL x growth at LAT/MAT/elevation and now looking within site
+
+Ruben: 
+	- Meta-analysis would be impossible because of terminology 
+	- Spatial and taxonomic discrepancy between different research groups
+	- Many tree ring studies focus on fall or spring correlations but not looking at GSL actually
+	- Are we being nit-picky? Do we need to separate GSL and temperature? 
+
+
+## Week 18 (22 May)
 
 ## Week 17 (15 May 2023)
 
