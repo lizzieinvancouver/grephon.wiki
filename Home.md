@@ -4,8 +4,9 @@ We're reading about tree phenology and growth relationships this fall. Yay!
 
 ## Upcoming meetings ...
         Week of 29 May -- FINISH your table
+        THURSDAY June 8th: 4:30-6pm
         June Mondays also (after first week, TBA then) and probably July
-        Jun 12, 2023 04:30 PM
+        Jun 12, 2023 04:30 PM 
         Jun 19, 2023 04:30 PM
         Jun 26, 2023 04:30 PM
 
