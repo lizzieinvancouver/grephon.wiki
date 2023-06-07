@@ -68,6 +68,7 @@ To this:
 [17] "photosynthesis"                                                                              "root:shoot ratio"                                                                           
 [19] "stem density"                                                                                "stomatal conductance"                                                                       
 [21] "water-use efficiencty"  
+
 ```
 
 Can I simplify it more?
