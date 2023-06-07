@@ -55,7 +55,7 @@ I simplified growth from all this:
 ```
 
 To this: 
-````                                                                                             
+```                                                                                             
 > unique(sort(d$growth))
  [1] ""                                                                                            "annual core"                                                                                
  [3] "annual core (simulated to intraannual)"                                                      "biomass"                                                                                    
