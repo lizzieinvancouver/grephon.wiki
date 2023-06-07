@@ -10,8 +10,8 @@
 3. Other ideas?
 
 # Other stuff
-I simplified growth, can I simplify it more?
-````
+I simplified growth from all this:
+```
 > unique(sort(d$growth_metric)) 
  [1] ""                                                                                                                      
  [2] "annual core"                                                                                                           
@@ -51,7 +51,11 @@ I simplified growth, can I simplify it more?
 [36] "root:shoot ratio"                                                                                                      
 [37] "stem density; proportion flowering; proportion fruiting"                                                               
 [38] "stomatal conductance"                                                                                                  
-[39] "water-use efficiencty"                                                                                                 
+[39] "water-use efficiencty"    
+```
+
+To this: 
+````                                                                                             
 > unique(sort(d$growth))
  [1] ""                                                                                            "annual core"                                                                                
  [3] "annual core (simulated to intraannual)"                                                      "biomass"                                                                                    
@@ -65,3 +69,4 @@ I simplified growth, can I simplify it more?
 [19] "stem density"                                                                                "stomatal conductance"                                                                       
 [21] "water-use efficiencty"  
 ```
+Can I simplify it more?
