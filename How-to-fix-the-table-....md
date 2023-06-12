@@ -4,7 +4,7 @@
 1. Species_num: how particular are we about this? E.g., all species in study, or only those in GSLXgrowth tests? (e.g. vitasse)
 2. For gs_satellite_start, enter NA if not satellite, yes? (YES) 
 3. How many rows .... per species if results differ?
-4. How many rows .... per unique test if results differ? (Read out Janneke's example)
+4. How many rows .... per unique test if results differ? Especially when they end/start/duration separately. (Discuss then, read out Janneke's example)
 5. for the gs_start_metric: do we use both tags if both are true - [data not found] and [not used for gsxgrowth]?
 6. gs_all_metrics_described: they didn't end up using the start of season metric but they fully described their methods. There were no details on the start of season data so I put "yes - they fully describe the metrics used but then they don't share the start of season data or include it in the gsl metric" - is that correct?
 7. `gs_start_metric` and `gs_end_metric` and `gs_metric_used` ... I was thinking that I would like to flip this and have `gs_start_metric` and `gs_end_metric` be what you are ABOUT to report on (add back in starttoend vs suitabledays???) and then make `gs_metric_used` become `gs_metric_notused` and you can add info there. My issue with the new approach of `gs_metric_used` is **that everyone has to follow it exactly**, otherwise a ton of the most important info will get entered there in a super (for me) messy way. 
