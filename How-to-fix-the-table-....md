@@ -1,3 +1,13 @@
+# Discussing new version 
+12 June 2023
+
+1. Species_num: how particular are we about this? E.g., all species in study, or only those in GSLXgrowth tests? (e.g. vitasse)
+2. For gs_satellite_start, enter NA if not satellite, yes? (YES) 
+3. How many rows .... per species if results differ?
+4. How many rows .... per unique test if results differ?
+5. `gs_start_metric` and `gs_end_metric` and `gs_metric_used` ... I actually would like to flip this and have `gs_start_metric` and `gs_end_metric` be what you are ABOUT to report on (add back in starttoend vs suitabledays???) and then make `gs_metric_used` become `gs_metric_notused` and you can add info there. My issue with the new approach of `gs_metric_used` is that a ton of the most important info will get entered there in a super (for me) messy way; that's not good. 
+
+
 # Our biggest problems
 ## Current issues 
 
