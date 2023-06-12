@@ -1,13 +1,22 @@
 # Discussing new version 
 12 June 2023 meeting
 
-1. Species_num: how particular are we about this? E.g., all species in study, or only those in GSLXgrowth tests? (e.g. vitasse)
-2. For gs_satellite_start, enter NA if not satellite, yes? (YES) 
-3. How many rows .... per species if results differ? TODO, can break it out if super divergent
-4. How many rows .... per unique test if results differ? Especially when they end/start/duration separately. (Discuss then, read out Janneke's example)
-5. for the gs_start_metric: do we use both tags if both are true - [data not found] and [not used for gsxgrowth]? TODO
-6. gs_all_metrics_described: they didn't end up using the start of season metric but they fully described their methods. There were no details on the start of season data so I put "yes - they fully describe the metrics used but then they don't share the start of season data or include it in the gsl metric" - is that correct? .. Yes! That is correct, report based on teh metrics tehy used. TODO
-7. `gs_start_metric` and `gs_end_metric` and `gs_metric_used` ... I was thinking that I would like to flip this and have `gs_start_metric` and `gs_end_metric` be what you are ABOUT to report on (add back in starttoend vs suitabledays???) and then make `gs_metric_used` become `gs_metric_notused` and you can add info there. My issue with the new approach of `gs_metric_used` is **that everyone has to follow it exactly**, otherwise a ton of the most important info will get entered there in a super (for me) messy way. 
+
+ONE new column: **gs_metric_other [new!]**: Other metrics of GS that found similar results to those you are reporting (and are clearly shown and easy to find in the paper) but you do not need to break out into multiple rows based on aforementioned multi-row rules. Separate multiple entries with a comma.
+
+_example_: start metric, end metric 
+
+`clearly shown and easy to find in the paper' means you should not be killing yourself to track down these results; if there is accompanying graph or statistic to your main result, add it here. Otherwise leave as NA meaning 'did not easily see other metrics that belong in this row.'
+
+Other columns updated, see new meta file.  
+
+1. Species_num: how particular are we about this? E.g., all species in study, or only those in GSLXgrowth tests? ANSWER: Aim to give the number related to the study/result you’re reporting, where **easily** possible. 
+2. For gs_satellite_start, enter NA if not satellite, yes? ANSWER: Yes! Good catch. 
+3. How many rows .... per species if results differ? ANSWER: Generally one row unless the results are very divergent, then can enter as multiple rows. 
+4. How many rows .... per unique test if results differ? Especially when they end/start/duration separately. ANSWER: If the results differ then enter multiple rows. Also, if the do start and end, but do not do GSL, then it should be one row for each metric. 
+5. for the gs_start_metric: do we use both tags if both are true - [data not found] and [not used for gsxgrowth]? ANSWER: If both, enter [data not found and not used for gsxgrowth]
+6. gs_all_metrics_described: they didn't end up using the start of season metric but they fully described their methods. There were no details on the start of season data so I put "yes - they fully describe the metrics used but then they don't share the start of season data or include it in the gsl metric" - is that correct? .. ANSWER Yes! That is correct, **report based on the metrics they used.**
+7. Remember that now `gs_metric_used` is an important column for analyses, so it would be helpful **that everyone has to follow entry options exactly**, otherwise a ton of the most important info will get entered there in a super (for me) messy way. 
 
 
 # Our biggest problems
