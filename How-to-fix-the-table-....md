@@ -5,7 +5,7 @@
 2. For gs_satellite_start, enter NA if not satellite, yes? (YES) 
 3. How many rows .... per species if results differ?
 4. How many rows .... per unique test if results differ? (Read out Janneke's example)
-5. `gs_start_metric` and `gs_end_metric` and `gs_metric_used` ... I actually would like to flip this and have `gs_start_metric` and `gs_end_metric` be what you are ABOUT to report on (add back in starttoend vs suitabledays???) and then make `gs_metric_used` become `gs_metric_notused` and you can add info there. My issue with the new approach of `gs_metric_used` is that a ton of the most important info will get entered there in a super (for me) messy way; that's not good. 
+5. `gs_start_metric` and `gs_end_metric` and `gs_metric_used` ... I was thinking that I would like to flip this and have `gs_start_metric` and `gs_end_metric` be what you are ABOUT to report on (add back in starttoend vs suitabledays???) and then make `gs_metric_used` become `gs_metric_notused` and you can add info there. My issue with the new approach of `gs_metric_used` is that everyone has to follow it exactly, otherwise a ton of the most important info will get entered there in a super (for me) messy way. 
 
 
 # Our biggest problems
