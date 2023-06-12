@@ -1,5 +1,5 @@
 # Discussing new version 
-12 June 2023
+12 June 2023 meeting
 
 1. Species_num: how particular are we about this? E.g., all species in study, or only those in GSLXgrowth tests? (e.g. vitasse)
 2. For gs_satellite_start, enter NA if not satellite, yes? (YES) 
