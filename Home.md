@@ -15,6 +15,35 @@ Friday June 2, see issue #7
 
 ## Next time ... 
 
+## Week so many ... (June 19)
+
+Here's the GREPHON update: 
+
+We (I) randomly assigned folks to groups to address areas we need to develop -- and can likely use the data to develop.
+
+By next Monday, please spend a little time in your group* trying to address the tasks/questions for your group and report back next Monday at the usual time. (You'll then be switched to a new group most likely.)
+
+* Do what you can on this! Meet and discuss, or divide up over email (or one person takes the lead), or whatever is possible in one week (we know that is short, so just do what you can). 
+
+
+Kavya and Alana and Rubén -- External factors:
+- What does the data from the table say about what we know/have found? (Any bias in what groups study what etc.)?
+- What is relevant/important and seems missing from current results?
+- Next steps to advance this topic?
+
+Fredi and Janneke -- Endogenous factors:
+- What does the data from the table say about what we know/have found? (Any bias in what groups study what etc.)?
+- What is relevant/important and seems missing from current results?
+- Next steps to advance this topic?
+
+Cat and Ailene -- measurements ...
+- Specific request: Work on figure of pathway(s) from GSL to growth and how to map our data to it. (If you need help, you can look up 2023Apr11_Grephon37.jpg on the repo; but may be good to start fresh). 
+
+Lizzie: Try to address queries on biome, country, species for overall findings. 
+
+I suggest you all make your own R file using code here: 
+https://github.com/lizzieinvancouver/grephon/blob/main/analyses/tablemergeclean.R
+
 ## Week 18 (22 May)
 
 Fredi: 
