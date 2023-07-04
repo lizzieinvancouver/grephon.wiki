@@ -11,9 +11,14 @@ We're reading about tree phenology and growth relationships this fall. Yay!
         Jun 26, 2023 04:30 PM
 
 ## Upcoming deadlines ...
-Friday June 2, see issue #7
+
 
 ## Next time ... 
+
+## Week of 3 July 
+
+- Reviewed some results from table (see outline)
+- NEXT UP: Team external and Team endogenous need to draft their findings; Ruben will work on a path figure (see issue [number 10](https://github.com/lizzieinvancouver/grephon/issues/10))
 
 ## Week so many ... (June 19)
 
@@ -43,6 +48,8 @@ Lizzie: Try to address queries on biome, country, species for overall findings.
 
 I suggest you all make your own R file using code here: 
 https://github.com/lizzieinvancouver/grephon/blob/main/analyses/tablemergeclean.R
+
+## Friday June 2 deadline: see issue #7
 
 ## Week 18 (22 May)
 
